@@ -1,0 +1,2042 @@
+
+Bilkode_SW15.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000004  00800200  00000c1a  00000cae  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         00000c1a  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000001  00800204  00800204  00000cb2  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000cb2  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00000ce4  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 000001d0  00000000  00000000  00000d24  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00001ff9  00000000  00000000  00000ef4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 0000113a  00000000  00000000  00002eed  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   00000ff4  00000000  00000000  00004027  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  00000390  00000000  00000000  0000501c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    00000853  00000000  00000000  000053ac  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    0000090e  00000000  00000000  00005bff  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000150  00000000  00000000  0000650d  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	71 c0       	rjmp	.+226    	; 0xe4 <__ctors_end>
+   2:	00 00       	nop
+   4:	8e c0       	rjmp	.+284    	; 0x122 <__bad_interrupt>
+   6:	00 00       	nop
+   8:	8c c0       	rjmp	.+280    	; 0x122 <__bad_interrupt>
+   a:	00 00       	nop
+   c:	62 c1       	rjmp	.+708    	; 0x2d2 <__vector_3>
+   e:	00 00       	nop
+  10:	88 c0       	rjmp	.+272    	; 0x122 <__bad_interrupt>
+  12:	00 00       	nop
+  14:	86 c0       	rjmp	.+268    	; 0x122 <__bad_interrupt>
+  16:	00 00       	nop
+  18:	84 c0       	rjmp	.+264    	; 0x122 <__bad_interrupt>
+  1a:	00 00       	nop
+  1c:	82 c0       	rjmp	.+260    	; 0x122 <__bad_interrupt>
+  1e:	00 00       	nop
+  20:	80 c0       	rjmp	.+256    	; 0x122 <__bad_interrupt>
+  22:	00 00       	nop
+  24:	7e c0       	rjmp	.+252    	; 0x122 <__bad_interrupt>
+  26:	00 00       	nop
+  28:	7c c0       	rjmp	.+248    	; 0x122 <__bad_interrupt>
+  2a:	00 00       	nop
+  2c:	7a c0       	rjmp	.+244    	; 0x122 <__bad_interrupt>
+  2e:	00 00       	nop
+  30:	78 c0       	rjmp	.+240    	; 0x122 <__bad_interrupt>
+  32:	00 00       	nop
+  34:	76 c0       	rjmp	.+236    	; 0x122 <__bad_interrupt>
+  36:	00 00       	nop
+  38:	74 c0       	rjmp	.+232    	; 0x122 <__bad_interrupt>
+  3a:	00 00       	nop
+  3c:	72 c0       	rjmp	.+228    	; 0x122 <__bad_interrupt>
+  3e:	00 00       	nop
+  40:	70 c0       	rjmp	.+224    	; 0x122 <__bad_interrupt>
+  42:	00 00       	nop
+  44:	6e c0       	rjmp	.+220    	; 0x122 <__bad_interrupt>
+  46:	00 00       	nop
+  48:	6c c0       	rjmp	.+216    	; 0x122 <__bad_interrupt>
+  4a:	00 00       	nop
+  4c:	6a c0       	rjmp	.+212    	; 0x122 <__bad_interrupt>
+  4e:	00 00       	nop
+  50:	68 c0       	rjmp	.+208    	; 0x122 <__bad_interrupt>
+  52:	00 00       	nop
+  54:	66 c0       	rjmp	.+204    	; 0x122 <__bad_interrupt>
+  56:	00 00       	nop
+  58:	64 c0       	rjmp	.+200    	; 0x122 <__bad_interrupt>
+  5a:	00 00       	nop
+  5c:	62 c0       	rjmp	.+196    	; 0x122 <__bad_interrupt>
+  5e:	00 00       	nop
+  60:	60 c0       	rjmp	.+192    	; 0x122 <__bad_interrupt>
+  62:	00 00       	nop
+  64:	5e c0       	rjmp	.+188    	; 0x122 <__bad_interrupt>
+  66:	00 00       	nop
+  68:	5c c0       	rjmp	.+184    	; 0x122 <__bad_interrupt>
+  6a:	00 00       	nop
+  6c:	5a c0       	rjmp	.+180    	; 0x122 <__bad_interrupt>
+  6e:	00 00       	nop
+  70:	58 c0       	rjmp	.+176    	; 0x122 <__bad_interrupt>
+  72:	00 00       	nop
+  74:	56 c0       	rjmp	.+172    	; 0x122 <__bad_interrupt>
+  76:	00 00       	nop
+  78:	54 c0       	rjmp	.+168    	; 0x122 <__bad_interrupt>
+  7a:	00 00       	nop
+  7c:	52 c0       	rjmp	.+164    	; 0x122 <__bad_interrupt>
+  7e:	00 00       	nop
+  80:	50 c0       	rjmp	.+160    	; 0x122 <__bad_interrupt>
+  82:	00 00       	nop
+  84:	4e c0       	rjmp	.+156    	; 0x122 <__bad_interrupt>
+  86:	00 00       	nop
+  88:	4c c0       	rjmp	.+152    	; 0x122 <__bad_interrupt>
+  8a:	00 00       	nop
+  8c:	4a c0       	rjmp	.+148    	; 0x122 <__bad_interrupt>
+  8e:	00 00       	nop
+  90:	48 c0       	rjmp	.+144    	; 0x122 <__bad_interrupt>
+  92:	00 00       	nop
+  94:	46 c0       	rjmp	.+140    	; 0x122 <__bad_interrupt>
+  96:	00 00       	nop
+  98:	44 c0       	rjmp	.+136    	; 0x122 <__bad_interrupt>
+  9a:	00 00       	nop
+  9c:	42 c0       	rjmp	.+132    	; 0x122 <__bad_interrupt>
+  9e:	00 00       	nop
+  a0:	40 c0       	rjmp	.+128    	; 0x122 <__bad_interrupt>
+  a2:	00 00       	nop
+  a4:	3e c0       	rjmp	.+124    	; 0x122 <__bad_interrupt>
+  a6:	00 00       	nop
+  a8:	3c c0       	rjmp	.+120    	; 0x122 <__bad_interrupt>
+  aa:	00 00       	nop
+  ac:	3a c0       	rjmp	.+116    	; 0x122 <__bad_interrupt>
+  ae:	00 00       	nop
+  b0:	38 c0       	rjmp	.+112    	; 0x122 <__bad_interrupt>
+  b2:	00 00       	nop
+  b4:	36 c0       	rjmp	.+108    	; 0x122 <__bad_interrupt>
+  b6:	00 00       	nop
+  b8:	34 c0       	rjmp	.+104    	; 0x122 <__bad_interrupt>
+  ba:	00 00       	nop
+  bc:	32 c0       	rjmp	.+100    	; 0x122 <__bad_interrupt>
+  be:	00 00       	nop
+  c0:	30 c0       	rjmp	.+96     	; 0x122 <__bad_interrupt>
+  c2:	00 00       	nop
+  c4:	2e c0       	rjmp	.+92     	; 0x122 <__bad_interrupt>
+  c6:	00 00       	nop
+  c8:	2c c0       	rjmp	.+88     	; 0x122 <__bad_interrupt>
+  ca:	00 00       	nop
+  cc:	2a c0       	rjmp	.+84     	; 0x122 <__bad_interrupt>
+  ce:	00 00       	nop
+  d0:	28 c0       	rjmp	.+80     	; 0x122 <__bad_interrupt>
+  d2:	00 00       	nop
+  d4:	26 c0       	rjmp	.+76     	; 0x122 <__bad_interrupt>
+  d6:	00 00       	nop
+  d8:	24 c0       	rjmp	.+72     	; 0x122 <__bad_interrupt>
+  da:	00 00       	nop
+  dc:	22 c0       	rjmp	.+68     	; 0x122 <__bad_interrupt>
+  de:	00 00       	nop
+  e0:	20 c0       	rjmp	.+64     	; 0x122 <__bad_interrupt>
+	...
+
+000000e4 <__ctors_end>:
+  e4:	11 24       	eor	r1, r1
+  e6:	1f be       	out	0x3f, r1	; 63
+  e8:	cf ef       	ldi	r28, 0xFF	; 255
+  ea:	d1 e2       	ldi	r29, 0x21	; 33
+  ec:	de bf       	out	0x3e, r29	; 62
+  ee:	cd bf       	out	0x3d, r28	; 61
+  f0:	00 e0       	ldi	r16, 0x00	; 0
+  f2:	0c bf       	out	0x3c, r16	; 60
+
+000000f4 <__do_copy_data>:
+  f4:	12 e0       	ldi	r17, 0x02	; 2
+  f6:	a0 e0       	ldi	r26, 0x00	; 0
+  f8:	b2 e0       	ldi	r27, 0x02	; 2
+  fa:	ea e1       	ldi	r30, 0x1A	; 26
+  fc:	fc e0       	ldi	r31, 0x0C	; 12
+  fe:	00 e0       	ldi	r16, 0x00	; 0
+ 100:	0b bf       	out	0x3b, r16	; 59
+ 102:	02 c0       	rjmp	.+4      	; 0x108 <__do_copy_data+0x14>
+ 104:	07 90       	elpm	r0, Z+
+ 106:	0d 92       	st	X+, r0
+ 108:	a4 30       	cpi	r26, 0x04	; 4
+ 10a:	b1 07       	cpc	r27, r17
+ 10c:	d9 f7       	brne	.-10     	; 0x104 <__do_copy_data+0x10>
+
+0000010e <__do_clear_bss>:
+ 10e:	22 e0       	ldi	r18, 0x02	; 2
+ 110:	a4 e0       	ldi	r26, 0x04	; 4
+ 112:	b2 e0       	ldi	r27, 0x02	; 2
+ 114:	01 c0       	rjmp	.+2      	; 0x118 <.do_clear_bss_start>
+
+00000116 <.do_clear_bss_loop>:
+ 116:	1d 92       	st	X+, r1
+
+00000118 <.do_clear_bss_start>:
+ 118:	a5 30       	cpi	r26, 0x05	; 5
+ 11a:	b2 07       	cpc	r27, r18
+ 11c:	e1 f7       	brne	.-8      	; 0x116 <.do_clear_bss_loop>
+ 11e:	10 d1       	rcall	.+544    	; 0x340 <main>
+ 120:	7a c5       	rjmp	.+2804   	; 0xc16 <_exit>
+
+00000122 <__bad_interrupt>:
+ 122:	6e cf       	rjmp	.-292    	; 0x0 <__vectors>
+
+00000124 <initLEDport>:
+	{
+		// Dan maske på basis af parameteren (led_nr)
+		mask = 0b00000001 << led_nr;
+		// Tænd den aktuelle lysdiode (de andre ændres ikke)
+		
+		PORTB = PINB & ~mask;
+ 124:	8f ef       	ldi	r24, 0xFF	; 255
+ 126:	84 b9       	out	0x04, r24	; 4
+ 128:	15 b8       	out	0x05, r1	; 5
+ 12a:	08 95       	ret
+
+0000012c <turnOnLED>:
+ 12c:	88 30       	cpi	r24, 0x08	; 8
+ 12e:	60 f4       	brcc	.+24     	; 0x148 <turnOnLED+0x1c>
+ 130:	21 e0       	ldi	r18, 0x01	; 1
+ 132:	30 e0       	ldi	r19, 0x00	; 0
+ 134:	a9 01       	movw	r20, r18
+ 136:	02 c0       	rjmp	.+4      	; 0x13c <turnOnLED+0x10>
+ 138:	44 0f       	add	r20, r20
+ 13a:	55 1f       	adc	r21, r21
+ 13c:	8a 95       	dec	r24
+ 13e:	e2 f7       	brpl	.-8      	; 0x138 <turnOnLED+0xc>
+ 140:	ca 01       	movw	r24, r20
+ 142:	93 b1       	in	r25, 0x03	; 3
+ 144:	89 2b       	or	r24, r25
+ 146:	85 b9       	out	0x05, r24	; 5
+ 148:	08 95       	ret
+
+0000014a <toggleLED>:
+void toggleLED(unsigned char led_nr)
+{
+		// Lokal variabel
+		unsigned char mask;
+		// Vi skal kun lave noget, hvis led_nr < 8
+		if (led_nr <= MAX_LED_NR)
+ 14a:	88 30       	cpi	r24, 0x08	; 8
+ 14c:	60 f4       	brcc	.+24     	; 0x166 <toggleLED+0x1c>
+		{
+			// Dan maske på basis af parameteren (led_nr)
+			mask = 0b00000001 << led_nr;
+ 14e:	21 e0       	ldi	r18, 0x01	; 1
+ 150:	30 e0       	ldi	r19, 0x00	; 0
+ 152:	a9 01       	movw	r20, r18
+ 154:	02 c0       	rjmp	.+4      	; 0x15a <toggleLED+0x10>
+ 156:	44 0f       	add	r20, r20
+ 158:	55 1f       	adc	r21, r21
+ 15a:	8a 95       	dec	r24
+ 15c:	e2 f7       	brpl	.-8      	; 0x156 <toggleLED+0xc>
+ 15e:	ca 01       	movw	r24, r20
+			// Tænd den aktuelle lysdiode (de andre ændres ikke)
+			PORTB = PINB ^ mask;
+ 160:	93 b1       	in	r25, 0x03	; 3
+ 162:	89 27       	eor	r24, r25
+ 164:	85 b9       	out	0x05, r24	; 5
+ 166:	08 95       	ret
+
+00000168 <SendChar>:
+#include <avr/io.h>
+#include <util/delay.h>
+#include <string.h>
+
+void SendChar(char bogstav) {
+	while (!(UCSR0A & (1 << UDRE0)));
+ 168:	90 91 c0 00 	lds	r25, 0x00C0	; 0x8000c0 <__TEXT_REGION_LENGTH__+0x7c00c0>
+ 16c:	95 ff       	sbrs	r25, 5
+ 16e:	fc cf       	rjmp	.-8      	; 0x168 <SendChar>
+	
+	UDR0 = bogstav;
+ 170:	80 93 c6 00 	sts	0x00C6, r24	; 0x8000c6 <__TEXT_REGION_LENGTH__+0x7c00c6>
+ 174:	08 95       	ret
+
+00000176 <initUART>:
+}
+
+
+void initUART() {
+	// Siden vi bruger serial mode sætter vi baud rate til 9600, da det tillader asynkron serial kommunikation
+	UBRR0H = (unsigned char)(103 >> 8);
+ 176:	10 92 c5 00 	sts	0x00C5, r1	; 0x8000c5 <__TEXT_REGION_LENGTH__+0x7c00c5>
+	UBRR0L = (unsigned char)103;
+ 17a:	87 e6       	ldi	r24, 0x67	; 103
+ 17c:	80 93 c4 00 	sts	0x00C4, r24	; 0x8000c4 <__TEXT_REGION_LENGTH__+0x7c00c4>
+	
+	
+	UCSR0B = (1 << TXEN0) | (1 << RXEN0); // Inititialisere TX og RX port 0
+ 180:	88 e1       	ldi	r24, 0x18	; 24
+ 182:	80 93 c1 00 	sts	0x00C1, r24	; 0x8000c1 <__TEXT_REGION_LENGTH__+0x7c00c1>
+	
+	UCSR0C = (1 << UCSZ01) | (1 << UCSZ00);
+ 186:	86 e0       	ldi	r24, 0x06	; 6
+ 188:	80 93 c2 00 	sts	0x00C2, r24	; 0x8000c2 <__TEXT_REGION_LENGTH__+0x7c00c2>
+ 18c:	08 95       	ret
+
+0000018e <SendCommand>:
+}
+
+
+void SendCommand(uint8_t cmd, uint8_t feedback, uint8_t para1, uint8_t para2) {
+ 18e:	ef 92       	push	r14
+ 190:	ff 92       	push	r15
+ 192:	0f 93       	push	r16
+ 194:	1f 93       	push	r17
+ 196:	cf 93       	push	r28
+ 198:	df 93       	push	r29
+ 19a:	e8 2e       	mov	r14, r24
+ 19c:	f6 2e       	mov	r15, r22
+ 19e:	04 2f       	mov	r16, r20
+ 1a0:	12 2f       	mov	r17, r18
+	uint16_t checksum = 0xFFFF - (cmd + feedback + para1 + para2) + 1;
+ 1a2:	c6 2f       	mov	r28, r22
+ 1a4:	d0 e0       	ldi	r29, 0x00	; 0
+ 1a6:	c8 0f       	add	r28, r24
+ 1a8:	d1 1d       	adc	r29, r1
+ 1aa:	c4 0f       	add	r28, r20
+ 1ac:	d1 1d       	adc	r29, r1
+ 1ae:	c2 0f       	add	r28, r18
+ 1b0:	d1 1d       	adc	r29, r1
+ 1b2:	d1 95       	neg	r29
+ 1b4:	c1 95       	neg	r28
+ 1b6:	d1 09       	sbc	r29, r1
+	
+	//
+	SendChar(0x7E);
+ 1b8:	8e e7       	ldi	r24, 0x7E	; 126
+ 1ba:	d6 df       	rcall	.-84     	; 0x168 <SendChar>
+	SendChar(cmd);
+ 1bc:	8e 2d       	mov	r24, r14
+ 1be:	d4 df       	rcall	.-88     	; 0x168 <SendChar>
+	SendChar(feedback);
+ 1c0:	8f 2d       	mov	r24, r15
+ 1c2:	d2 df       	rcall	.-92     	; 0x168 <SendChar>
+	SendChar(para1);
+ 1c4:	80 2f       	mov	r24, r16
+ 1c6:	d0 df       	rcall	.-96     	; 0x168 <SendChar>
+	SendChar(para2);
+ 1c8:	81 2f       	mov	r24, r17
+ 1ca:	ce df       	rcall	.-100    	; 0x168 <SendChar>
+	SendChar(checksum >> 8);
+ 1cc:	8d 2f       	mov	r24, r29
+ 1ce:	cc df       	rcall	.-104    	; 0x168 <SendChar>
+	SendChar(checksum & 0xFF);
+ 1d0:	8c 2f       	mov	r24, r28
+ 1d2:	ca df       	rcall	.-108    	; 0x168 <SendChar>
+ 1d4:	8f ee       	ldi	r24, 0xEF	; 239
+	SendChar(0xEF);
+ 1d6:	c8 df       	rcall	.-112    	; 0x168 <SendChar>
+ 1d8:	df 91       	pop	r29
+ 1da:	cf 91       	pop	r28
+	
+}
+ 1dc:	1f 91       	pop	r17
+ 1de:	0f 91       	pop	r16
+ 1e0:	ff 90       	pop	r15
+ 1e2:	ef 90       	pop	r14
+ 1e4:	08 95       	ret
+
+000001e6 <setVolume>:
+ 1e6:	20 e0       	ldi	r18, 0x00	; 0
+ 1e8:	40 e0       	ldi	r20, 0x00	; 0
+
+void setVolume() {
+	SendCommand(0x0C, 0x00, 0x00, 0x00); // Nulstiller lyd, sætter til 0, uden delay
+ 1ea:	60 e0       	ldi	r22, 0x00	; 0
+ 1ec:	8c e0       	ldi	r24, 0x0C	; 12
+ 1ee:	cf df       	rcall	.-98     	; 0x18e <SendCommand>
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 1f0:	2f ef       	ldi	r18, 0xFF	; 255
+ 1f2:	83 ed       	ldi	r24, 0xD3	; 211
+ 1f4:	90 e3       	ldi	r25, 0x30	; 48
+ 1f6:	21 50       	subi	r18, 0x01	; 1
+ 1f8:	80 40       	sbci	r24, 0x00	; 0
+ 1fa:	90 40       	sbci	r25, 0x00	; 0
+ 1fc:	e1 f7       	brne	.-8      	; 0x1f6 <setVolume+0x10>
+ 1fe:	00 c0       	rjmp	.+0      	; 0x200 <setVolume+0x1a>
+ 200:	00 00       	nop
+	_delay_ms(1000);
+	
+	SendCommand(0x06, 0x00, 0x00, 0x1E); // Efter kort delay skrue op til max (30)
+ 202:	2e e1       	ldi	r18, 0x1E	; 30
+ 204:	40 e0       	ldi	r20, 0x00	; 0
+ 206:	60 e0       	ldi	r22, 0x00	; 0
+ 208:	86 e0       	ldi	r24, 0x06	; 6
+ 20a:	c1 df       	rcall	.-126    	; 0x18e <SendCommand>
+ 20c:	2f ef       	ldi	r18, 0xFF	; 255
+ 20e:	89 ef       	ldi	r24, 0xF9	; 249
+ 210:	90 e0       	ldi	r25, 0x00	; 0
+ 212:	21 50       	subi	r18, 0x01	; 1
+ 214:	80 40       	sbci	r24, 0x00	; 0
+ 216:	90 40       	sbci	r25, 0x00	; 0
+ 218:	e1 f7       	brne	.-8      	; 0x212 <setVolume+0x2c>
+ 21a:	00 c0       	rjmp	.+0      	; 0x21c <setVolume+0x36>
+ 21c:	00 00       	nop
+ 21e:	08 95       	ret
+
+00000220 <playSoundStart>:
+	_delay_ms(20);
+
+}
+
+void playSoundStart(){
+	SendCommand(0x0F, 0x00, 0x01, 0x01); // Spiller folder 01, track 1
+ 220:	21 e0       	ldi	r18, 0x01	; 1
+ 222:	41 e0       	ldi	r20, 0x01	; 1
+ 224:	60 e0       	ldi	r22, 0x00	; 0
+ 226:	8f e0       	ldi	r24, 0x0F	; 15
+ 228:	b2 cf       	rjmp	.-156    	; 0x18e <SendCommand>
+ 22a:	08 95       	ret
+
+0000022c <playSoundPickup>:
+}
+
+void playSoundPickup(){
+	SendCommand(0x0F, 0x00, 0x01, 0x02); // Spiller folder 01, track 2
+ 22c:	22 e0       	ldi	r18, 0x02	; 2
+ 22e:	41 e0       	ldi	r20, 0x01	; 1
+ 230:	60 e0       	ldi	r22, 0x00	; 0
+ 232:	8f e0       	ldi	r24, 0x0F	; 15
+ 234:	ac cf       	rjmp	.-168    	; 0x18e <SendCommand>
+ 236:	08 95       	ret
+
+00000238 <playSoundJump>:
+}
+
+void playSoundJump(){
+	SendCommand(0x0F, 0x00, 0x01, 0x03); // Spiller folder 01, track 3
+ 238:	23 e0       	ldi	r18, 0x03	; 3
+ 23a:	41 e0       	ldi	r20, 0x01	; 1
+ 23c:	60 e0       	ldi	r22, 0x00	; 0
+ 23e:	8f e0       	ldi	r24, 0x0F	; 15
+ 240:	a6 cf       	rjmp	.-180    	; 0x18e <SendCommand>
+ 242:	08 95       	ret
+
+00000244 <playSoundReverse>:
+}
+
+void playSoundReverse(){
+	SendCommand(0x0F, 0x00, 0x01, 0x04); // Spiller folder 01, track 4
+ 244:	24 e0       	ldi	r18, 0x04	; 4
+ 246:	41 e0       	ldi	r20, 0x01	; 1
+ 248:	60 e0       	ldi	r22, 0x00	; 0
+ 24a:	8f e0       	ldi	r24, 0x0F	; 15
+ 24c:	a0 cf       	rjmp	.-192    	; 0x18e <SendCommand>
+ 24e:	08 95       	ret
+
+00000250 <playSoundBoost>:
+}
+
+void playSoundBoost(){
+	SendCommand(0x0F, 0x00, 0x01, 0x05); // Spiller folder 01, track 5
+ 250:	25 e0       	ldi	r18, 0x05	; 5
+ 252:	41 e0       	ldi	r20, 0x01	; 1
+ 254:	60 e0       	ldi	r22, 0x00	; 0
+ 256:	8f e0       	ldi	r24, 0x0F	; 15
+ 258:	9a cf       	rjmp	.-204    	; 0x18e <SendCommand>
+ 25a:	08 95       	ret
+
+0000025c <playSoundGoal>:
+}
+
+void playSoundGoal() {
+	SendCommand(0x0F, 0x00, 0x01, 0x06); // Spiller folder 01, track 6
+ 25c:	26 e0       	ldi	r18, 0x06	; 6
+ 25e:	41 e0       	ldi	r20, 0x01	; 1
+ 260:	60 e0       	ldi	r22, 0x00	; 0
+ 262:	8f e0       	ldi	r24, 0x0F	; 15
+ 264:	94 cf       	rjmp	.-216    	; 0x18e <SendCommand>
+ 266:	08 95       	ret
+
+00000268 <LysInnit>:
+#include <avr/interrupt.h>
+
+void LysInnit()
+{
+	//initiering af forlys på port L ben 1
+	DDRL |= (1<<PL1); //sætter pin 1 B til udgang, så forlys kan kontrolleres
+ 268:	ea e0       	ldi	r30, 0x0A	; 10
+ 26a:	f1 e0       	ldi	r31, 0x01	; 1
+ 26c:	80 81       	ld	r24, Z
+ 26e:	82 60       	ori	r24, 0x02	; 2
+ 270:	80 83       	st	Z, r24
+	
+	
+	//initiering af baglys timer og udgangsben
+	// Fast PWM, non-inverting OC2B
+	TCCR2A = 0b00100011;   // COM2B1/COM2B0 = Pin styrring  / WGM21/WGM20 = PWM mode
+ 272:	83 e2       	ldi	r24, 0x23	; 35
+ 274:	80 93 b0 00 	sts	0x00B0, r24	; 0x8000b0 <__TEXT_REGION_LENGTH__+0x7c00b0>
+	TCCR2B = 0b00000010;   // Prescaler = 8
+ 278:	82 e0       	ldi	r24, 0x02	; 2
+ 27a:	80 93 b1 00 	sts	0x00B1, r24	; 0x8000b1 <__TEXT_REGION_LENGTH__+0x7c00b1>
+	
+	DDRH |= (1<<PH6); //sætter pin 6 på port H til udgang, så baglys kan kontrolleres
+ 27e:	e1 e0       	ldi	r30, 0x01	; 1
+ 280:	f1 e0       	ldi	r31, 0x01	; 1
+ 282:	80 81       	ld	r24, Z
+ 284:	80 64       	ori	r24, 0x40	; 64
+ 286:	80 83       	st	Z, r24
+ 288:	08 95       	ret
+
+0000028a <head_on>:
+}
+
+void head_on()
+{
+	PORTL |= (1<<PL1); //Forlys tændes
+ 28a:	eb e0       	ldi	r30, 0x0B	; 11
+ 28c:	f1 e0       	ldi	r31, 0x01	; 1
+ 28e:	80 81       	ld	r24, Z
+ 290:	82 60       	ori	r24, 0x02	; 2
+ 292:	80 83       	st	Z, r24
+ 294:	08 95       	ret
+
+00000296 <head_off>:
+}
+
+void head_off()
+{
+	PORTL &= ~(1 << PL1);//forlys slukkes
+ 296:	eb e0       	ldi	r30, 0x0B	; 11
+ 298:	f1 e0       	ldi	r31, 0x01	; 1
+ 29a:	80 81       	ld	r24, Z
+ 29c:	8d 7f       	andi	r24, 0xFD	; 253
+ 29e:	80 83       	st	Z, r24
+ 2a0:	08 95       	ret
+
+000002a2 <Rear_on>:
+}
+
+void Rear_on()
+{
+	//baglys tændes (20%)
+	DDRH |= (1<<PH6); // tænder for udgangen på PH6
+ 2a2:	e1 e0       	ldi	r30, 0x01	; 1
+ 2a4:	f1 e0       	ldi	r31, 0x01	; 1
+ 2a6:	80 81       	ld	r24, Z
+ 2a8:	80 64       	ori	r24, 0x40	; 64
+ 2aa:	80 83       	st	Z, r24
+	OCR2B = 50; //svarer til 10 mA over baglyset
+ 2ac:	82 e3       	ldi	r24, 0x32	; 50
+ 2ae:	80 93 b4 00 	sts	0x00B4, r24	; 0x8000b4 <__TEXT_REGION_LENGTH__+0x7c00b4>
+ 2b2:	08 95       	ret
+
+000002b4 <Rear_off>:
+}
+	
+void Rear_off()
+{
+	DDRH &= ~(1 << PH6); //baglys slukkes ved at slukke for udgangen
+ 2b4:	e1 e0       	ldi	r30, 0x01	; 1
+ 2b6:	f1 e0       	ldi	r31, 0x01	; 1
+ 2b8:	80 81       	ld	r24, Z
+ 2ba:	8f 7b       	andi	r24, 0xBF	; 191
+ 2bc:	80 83       	st	Z, r24
+ 2be:	08 95       	ret
+
+000002c0 <Braking>:
+}
+	
+void Braking()
+{
+	//baglys tænd (100%)
+	DDRH |= (1<<PH6); // tænder for udgangen på PH6
+ 2c0:	e1 e0       	ldi	r30, 0x01	; 1
+ 2c2:	f1 e0       	ldi	r31, 0x01	; 1
+ 2c4:	80 81       	ld	r24, Z
+ 2c6:	80 64       	ori	r24, 0x40	; 64
+ 2c8:	80 83       	st	Z, r24
+	OCR2B = 255;  //svarer til 50 mA over baglyset
+ 2ca:	8f ef       	ldi	r24, 0xFF	; 255
+ 2cc:	80 93 b4 00 	sts	0x00B4, r24	; 0x8000b4 <__TEXT_REGION_LENGTH__+0x7c00b4>
+ 2d0:	08 95       	ret
+
+000002d2 <__vector_3>:
+#include "lyd/Sound.h" //Gør sådan, at vi kan bruge højtaler og SOMO
+
+
+volatile unsigned char sensor = 0; //laver en global værdi til vores sensor signal
+
+ISR(INT2_vect) { //interrupt sekvens for vores refleksprint, som sidder på INT2 - PD2
+ 2d2:	1f 92       	push	r1
+ 2d4:	0f 92       	push	r0
+ 2d6:	0f b6       	in	r0, 0x3f	; 63
+ 2d8:	0f 92       	push	r0
+ 2da:	11 24       	eor	r1, r1
+ 2dc:	0b b6       	in	r0, 0x3b	; 59
+ 2de:	0f 92       	push	r0
+ 2e0:	2f 93       	push	r18
+ 2e2:	3f 93       	push	r19
+ 2e4:	4f 93       	push	r20
+ 2e6:	5f 93       	push	r21
+ 2e8:	6f 93       	push	r22
+ 2ea:	7f 93       	push	r23
+ 2ec:	8f 93       	push	r24
+ 2ee:	9f 93       	push	r25
+ 2f0:	af 93       	push	r26
+ 2f2:	bf 93       	push	r27
+ 2f4:	ef 93       	push	r30
+ 2f6:	ff 93       	push	r31
+	sensor++; //inkrementerer den globale værdi "sensor"
+ 2f8:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 2fc:	8f 5f       	subi	r24, 0xFF	; 255
+ 2fe:	80 93 04 02 	sts	0x0204, r24	; 0x800204 <__data_end>
+	disable_Interupts(); //slår interrupt fra på INT2 - PD2 (indgangsbenet)
+ 302:	5b d3       	rcall	.+1718   	; 0x9ba <disable_Interupts>
+ 304:	2f ef       	ldi	r18, 0xFF	; 255
+ 306:	83 ec       	ldi	r24, 0xC3	; 195
+ 308:	99 e0       	ldi	r25, 0x09	; 9
+ 30a:	21 50       	subi	r18, 0x01	; 1
+ 30c:	80 40       	sbci	r24, 0x00	; 0
+ 30e:	90 40       	sbci	r25, 0x00	; 0
+ 310:	e1 f7       	brne	.-8      	; 0x30a <__vector_3+0x38>
+ 312:	00 c0       	rjmp	.+0      	; 0x314 <__vector_3+0x42>
+	_delay_ms(200); //venter på, at bilen har kørt forbi begge refleksbrikker før at et nyt interrupts kan laves
+	reset_Interrupt_Flag(); //nulstiller interrupts flaget og glemmer evt. gemte signaler fra sensor
+ 314:	00 00       	nop
+	enable_Interupts(); //slår interrupt til igen på INT2 - PD2 og bilen er nu klar til næste sensorpar
+ 316:	58 d3       	rcall	.+1712   	; 0x9c8 <reset_Interrupt_Flag>
+ 318:	53 d3       	rcall	.+1702   	; 0x9c0 <enable_Interupts>
+}
+ 31a:	ff 91       	pop	r31
+ 31c:	ef 91       	pop	r30
+ 31e:	bf 91       	pop	r27
+ 320:	af 91       	pop	r26
+ 322:	9f 91       	pop	r25
+ 324:	8f 91       	pop	r24
+ 326:	7f 91       	pop	r23
+ 328:	6f 91       	pop	r22
+ 32a:	5f 91       	pop	r21
+ 32c:	4f 91       	pop	r20
+ 32e:	3f 91       	pop	r19
+ 330:	2f 91       	pop	r18
+ 332:	0f 90       	pop	r0
+ 334:	0b be       	out	0x3b, r0	; 59
+ 336:	0f 90       	pop	r0
+ 338:	0f be       	out	0x3f, r0	; 63
+ 33a:	0f 90       	pop	r0
+ 33c:	1f 90       	pop	r1
+ 33e:	18 95       	reti
+
+00000340 <main>:
+
+
+int main(void) {
+	
+	init_sensor_interrupts(); //initiere vores sensorer og interrupt på INT2 - PD2.
+ 340:	31 d3       	rcall	.+1634   	; 0x9a4 <init_sensor_interrupts>
+	initSwitchPort(); //initiere trykknapperne og derved kan bilen startes med knap SW7
+ 342:	45 d3       	rcall	.+1674   	; 0x9ce <initSwitchPort>
+	PWM_init(); //initere motor og styring af motor
+ 344:	6e d1       	rcall	.+732    	; 0x622 <PWM_init>
+	initLEDport(); //initiere vores arduino_LED 
+ 346:	ee de       	rcall	.-548    	; 0x124 <initLEDport>
+	initUART(); //initiere UART til kommunikation med SOMO II
+ 348:	16 df       	rcall	.-468    	; 0x176 <initUART>
+	setVolume(); //skruer helt op for højtaleren
+ 34a:	4d df       	rcall	.-358    	; 0x1e6 <setVolume>
+ 34c:	8d df       	rcall	.-230    	; 0x268 <LysInnit>
+	
+	LysInnit(); //initiere vores forlys og baglys
+ 34e:	a3 df       	rcall	.-186    	; 0x296 <head_off>
+	head_off(); //slukker forlyset ved at slukke for pin, da der ingen spænding er over motoren endnu.
+ 350:	b1 df       	rcall	.-158    	; 0x2b4 <Rear_off>
+	Rear_off(); //slukker baglyset ved at slukke for pin, da der ingen spænding er over motoren endnu.
+ 352:	53 d3       	rcall	.+1702   	; 0x9fa <start>
+	
+	while(start() == 0) { //tjekker om knap 7 er trykket ned
+ 354:	89 2b       	or	r24, r25
+ 356:	e9 f3       	breq	.-6      	; 0x352 <main+0x12>
+ 358:	81 e0       	ldi	r24, 0x01	; 1
+ 35a:	e8 de       	rcall	.-560    	; 0x12c <turnOnLED>
+		//bliver her indtil trykknap 7 bliver aktiveret, som starter hele køre-sekvensen
+	}
+	turnOnLED(1); //tænder LED 1, som viser, at bilen er kommet ud af while loop og påbegyndt kørsel sekvens
+ 35c:	82 e0       	ldi	r24, 0x02	; 2
+ 35e:	e6 de       	rcall	.-564    	; 0x12c <turnOnLED>
+ 360:	5f df       	rcall	.-322    	; 0x220 <playSoundStart>
+	turnOnLED(2); //tænder LED 2, som viser, at bilen er kommet ud af while loop og påbegyndt kørsel sekvens
+ 362:	2f ef       	ldi	r18, 0xFF	; 255
+ 364:	83 e1       	ldi	r24, 0x13	; 19
+ 366:	9d ec       	ldi	r25, 0xCD	; 205
+	
+	playSoundStart(); //afspiller startlyd
+ 368:	21 50       	subi	r18, 0x01	; 1
+ 36a:	80 40       	sbci	r24, 0x00	; 0
+ 36c:	90 40       	sbci	r25, 0x00	; 0
+ 36e:	e1 f7       	brne	.-8      	; 0x368 <main+0x28>
+ 370:	00 c0       	rjmp	.+0      	; 0x372 <main+0x32>
+ 372:	00 00       	nop
+ 374:	78 94       	sei
+ 376:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+	
+	_delay_ms(4200); //venter til startlyden er færdig før motoren tændes
+	
+	sei(); //enabler globale interrupts. SKAL STÅ SOM DET SIDSTE INDEN vores MAIN while loop. MÅ IKKE RYKKES!!!!
+ 37a:	81 11       	cpse	r24, r1
+	
+	while (1) {
+		
+		if (sensor == 0) { //ved sensor 0 efter startlyd: -------------------------------------------------------
+ 37c:	12 c0       	rjmp	.+36     	; 0x3a2 <main+0x62>
+ 37e:	85 df       	rcall	.-246    	; 0x28a <head_on>
+ 380:	90 df       	rcall	.-224    	; 0x2a2 <Rear_on>
+			
+			head_on(); //tænder forlys
+ 382:	00 e0       	ldi	r16, 0x00	; 0
+ 384:	10 e0       	ldi	r17, 0x00	; 0
+			
+			Rear_on(); //tænder baglys
+ 386:	20 e0       	ldi	r18, 0x00	; 0
+ 388:	30 e0       	ldi	r19, 0x00	; 0
+		
+			forward(130,5.0,0); //forlæns acceleration
+ 38a:	40 ea       	ldi	r20, 0xA0	; 160
+ 38c:	50 e4       	ldi	r21, 0x40	; 64
+ 38e:	60 e0       	ldi	r22, 0x00	; 0
+ 390:	70 e0       	ldi	r23, 0x00	; 0
+ 392:	82 e0       	ldi	r24, 0x02	; 2
+ 394:	93 e4       	ldi	r25, 0x43	; 67
+ 396:	6a d1       	rcall	.+724    	; 0x66c <forward>
+ 398:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 39c:	88 23       	and	r24, r24
+ 39e:	e1 f3       	breq	.-8      	; 0x398 <main+0x58>
+			
+			while (sensor == 0) {
+ 3a0:	ea cf       	rjmp	.-44     	; 0x376 <main+0x36>
+ 3a2:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 3a6:	81 30       	cpi	r24, 0x01	; 1
+				//bliver her indtil ny sensor registreres
+			}
+			
+		} else if (sensor == 1) { //ved sensor 1: ---------------------------------------------------------------
+ 3a8:	89 f4       	brne	.+34     	; 0x3cc <main+0x8c>
+ 3aa:	40 df       	rcall	.-384    	; 0x22c <playSoundPickup>
+ 3ac:	00 e0       	ldi	r16, 0x00	; 0
+ 3ae:	10 e0       	ldi	r17, 0x00	; 0
+			
+			playSoundPickup(); //afspiller pickup sound
+ 3b0:	20 e0       	ldi	r18, 0x00	; 0
+ 3b2:	30 e0       	ldi	r19, 0x00	; 0
+			
+			forward(170,5.0,0); // forlæns acceleration
+ 3b4:	40 ea       	ldi	r20, 0xA0	; 160
+ 3b6:	50 e4       	ldi	r21, 0x40	; 64
+ 3b8:	60 e0       	ldi	r22, 0x00	; 0
+ 3ba:	70 e0       	ldi	r23, 0x00	; 0
+ 3bc:	8a e2       	ldi	r24, 0x2A	; 42
+ 3be:	93 e4       	ldi	r25, 0x43	; 67
+ 3c0:	55 d1       	rcall	.+682    	; 0x66c <forward>
+ 3c2:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 3c6:	81 30       	cpi	r24, 0x01	; 1
+ 3c8:	e1 f3       	breq	.-8      	; 0x3c2 <main+0x82>
+			
+			while (sensor == 1) {
+ 3ca:	d5 cf       	rjmp	.-86     	; 0x376 <main+0x36>
+ 3cc:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 3d0:	82 30       	cpi	r24, 0x02	; 2
+				//bliver her indtil ny sensor registreres
+			}
+			
+		} else if (sensor == 2) { //ved sensor 2: Sensor inden bakken ----------------------------------------
+ 3d2:	89 f4       	brne	.+34     	; 0x3f6 <main+0xb6>
+ 3d4:	2b df       	rcall	.-426    	; 0x22c <playSoundPickup>
+ 3d6:	00 e0       	ldi	r16, 0x00	; 0
+ 3d8:	10 e0       	ldi	r17, 0x00	; 0
+			
+			playSoundPickup(); //afspiller pickup sound
+ 3da:	20 e0       	ldi	r18, 0x00	; 0
+ 3dc:	30 e0       	ldi	r19, 0x00	; 0
+			
+			forward(195,5.0,0); //fuld forlæns acceleration til bakken
+ 3de:	40 ea       	ldi	r20, 0xA0	; 160
+ 3e0:	50 e4       	ldi	r21, 0x40	; 64
+ 3e2:	60 e0       	ldi	r22, 0x00	; 0
+ 3e4:	70 e0       	ldi	r23, 0x00	; 0
+ 3e6:	83 e4       	ldi	r24, 0x43	; 67
+ 3e8:	93 e4       	ldi	r25, 0x43	; 67
+ 3ea:	40 d1       	rcall	.+640    	; 0x66c <forward>
+ 3ec:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 3f0:	82 30       	cpi	r24, 0x02	; 2
+			
+			while (sensor == 2) {
+ 3f2:	e1 f3       	breq	.-8      	; 0x3ec <main+0xac>
+ 3f4:	c0 cf       	rjmp	.-128    	; 0x376 <main+0x36>
+ 3f6:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 3) { //ved sensor 3: ovenpå bakken -----------------------------------------
+ 3fa:	83 30       	cpi	r24, 0x03	; 3
+ 3fc:	91 f4       	brne	.+36     	; 0x422 <__LOCK_REGION_LENGTH__+0x22>
+ 3fe:	1c df       	rcall	.-456    	; 0x238 <playSoundJump>
+ 400:	5f df       	rcall	.-322    	; 0x2c0 <Braking>
+		
+			playSoundJump(); //afspiller jump sound
+ 402:	01 e0       	ldi	r16, 0x01	; 1
+ 404:	10 e0       	ldi	r17, 0x00	; 0
+			
+			Braking(); //tænder bremselys
+ 406:	20 e0       	ldi	r18, 0x00	; 0
+		
+			forward(90,20.0,1); //forlæns deacceleration
+ 408:	30 e0       	ldi	r19, 0x00	; 0
+ 40a:	40 ea       	ldi	r20, 0xA0	; 160
+ 40c:	51 e4       	ldi	r21, 0x41	; 65
+ 40e:	60 e0       	ldi	r22, 0x00	; 0
+ 410:	70 e0       	ldi	r23, 0x00	; 0
+ 412:	84 eb       	ldi	r24, 0xB4	; 180
+ 414:	92 e4       	ldi	r25, 0x42	; 66
+ 416:	2a d1       	rcall	.+596    	; 0x66c <forward>
+ 418:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 41c:	83 30       	cpi	r24, 0x03	; 3
+	
+			while (sensor == 3) {
+ 41e:	e1 f3       	breq	.-8      	; 0x418 <__LOCK_REGION_LENGTH__+0x18>
+ 420:	aa cf       	rjmp	.-172    	; 0x376 <main+0x36>
+ 422:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 426:	84 30       	cpi	r24, 0x04	; 4
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 4) { //ved sensor 4: sensor efter bakken -------------------------------------------------
+ 428:	d9 f4       	brne	.+54     	; 0x460 <__LOCK_REGION_LENGTH__+0x60>
+ 42a:	00 df       	rcall	.-512    	; 0x22c <playSoundPickup>
+ 42c:	01 e0       	ldi	r16, 0x01	; 1
+		
+			playSoundPickup(); //afspiller pickup sound
+ 42e:	10 e0       	ldi	r17, 0x00	; 0
+ 430:	20 e0       	ldi	r18, 0x00	; 0
+		
+			forward(90,10.0,1); //forlæns deaccleration
+ 432:	30 e0       	ldi	r19, 0x00	; 0
+ 434:	40 e2       	ldi	r20, 0x20	; 32
+ 436:	51 e4       	ldi	r21, 0x41	; 65
+ 438:	60 e0       	ldi	r22, 0x00	; 0
+ 43a:	70 e0       	ldi	r23, 0x00	; 0
+ 43c:	84 eb       	ldi	r24, 0xB4	; 180
+ 43e:	92 e4       	ldi	r25, 0x42	; 66
+ 440:	15 d1       	rcall	.+554    	; 0x66c <forward>
+ 442:	2f ef       	ldi	r18, 0xFF	; 255
+ 444:	89 e6       	ldi	r24, 0x69	; 105
+ 446:	98 e1       	ldi	r25, 0x18	; 24
+ 448:	21 50       	subi	r18, 0x01	; 1
+ 44a:	80 40       	sbci	r24, 0x00	; 0
+ 44c:	90 40       	sbci	r25, 0x00	; 0
+ 44e:	e1 f7       	brne	.-8      	; 0x448 <__LOCK_REGION_LENGTH__+0x48>
+ 450:	00 c0       	rjmp	.+0      	; 0x452 <__LOCK_REGION_LENGTH__+0x52>
+ 452:	00 00       	nop
+ 454:	26 df       	rcall	.-436    	; 0x2a2 <Rear_on>
+ 456:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			_delay_ms(500); //venter 0,5 sek med at slukke bremselys
+			
+			Rear_on(); // tænder normal baglys
+ 45a:	84 30       	cpi	r24, 0x04	; 4
+			
+			while (sensor == 4) {
+ 45c:	e1 f3       	breq	.-8      	; 0x456 <__LOCK_REGION_LENGTH__+0x56>
+ 45e:	8b cf       	rjmp	.-234    	; 0x376 <main+0x36>
+ 460:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 5) { //ved sensor 5: ---------------------------------------------------------------
+ 464:	85 30       	cpi	r24, 0x05	; 5
+ 466:	89 f4       	brne	.+34     	; 0x48a <__LOCK_REGION_LENGTH__+0x8a>
+ 468:	e1 de       	rcall	.-574    	; 0x22c <playSoundPickup>
+			
+			playSoundPickup();//afspiller pickup sound
+ 46a:	01 e0       	ldi	r16, 0x01	; 1
+ 46c:	10 e0       	ldi	r17, 0x00	; 0
+			
+			forward(90,30.0,1); // holder farten
+ 46e:	20 e0       	ldi	r18, 0x00	; 0
+ 470:	30 e0       	ldi	r19, 0x00	; 0
+ 472:	40 ef       	ldi	r20, 0xF0	; 240
+ 474:	51 e4       	ldi	r21, 0x41	; 65
+ 476:	60 e0       	ldi	r22, 0x00	; 0
+ 478:	70 e0       	ldi	r23, 0x00	; 0
+ 47a:	84 eb       	ldi	r24, 0xB4	; 180
+ 47c:	92 e4       	ldi	r25, 0x42	; 66
+ 47e:	f6 d0       	rcall	.+492    	; 0x66c <forward>
+ 480:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			while (sensor == 5) {
+ 484:	85 30       	cpi	r24, 0x05	; 5
+ 486:	e1 f3       	breq	.-8      	; 0x480 <__LOCK_REGION_LENGTH__+0x80>
+ 488:	76 cf       	rjmp	.-276    	; 0x376 <main+0x36>
+ 48a:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 6) { //ved sensor 6: nedbremsening af bilen før refleks 7 og begynd bak -------------
+ 48e:	86 30       	cpi	r24, 0x06	; 6
+ 490:	31 f5       	brne	.+76     	; 0x4de <__LOCK_REGION_LENGTH__+0xde>
+ 492:	cc de       	rcall	.-616    	; 0x22c <playSoundPickup>
+			
+			playSoundPickup();//afspiller pickup sound
+ 494:	15 df       	rcall	.-470    	; 0x2c0 <Braking>
+ 496:	01 e0       	ldi	r16, 0x01	; 1
+			
+			Braking(); //tænder bremselys
+ 498:	10 e0       	ldi	r17, 0x00	; 0
+ 49a:	20 e0       	ldi	r18, 0x00	; 0
+			
+			forward(0,50.0,1); //bremser bilen helt ned
+ 49c:	30 e0       	ldi	r19, 0x00	; 0
+ 49e:	48 e4       	ldi	r20, 0x48	; 72
+ 4a0:	52 e4       	ldi	r21, 0x42	; 66
+ 4a2:	60 e0       	ldi	r22, 0x00	; 0
+ 4a4:	70 e0       	ldi	r23, 0x00	; 0
+ 4a6:	cb 01       	movw	r24, r22
+ 4a8:	e1 d0       	rcall	.+450    	; 0x66c <forward>
+ 4aa:	2f ef       	ldi	r18, 0xFF	; 255
+ 4ac:	89 e6       	ldi	r24, 0x69	; 105
+ 4ae:	98 e1       	ldi	r25, 0x18	; 24
+ 4b0:	21 50       	subi	r18, 0x01	; 1
+ 4b2:	80 40       	sbci	r24, 0x00	; 0
+ 4b4:	90 40       	sbci	r25, 0x00	; 0
+ 4b6:	e1 f7       	brne	.-8      	; 0x4b0 <__LOCK_REGION_LENGTH__+0xb0>
+ 4b8:	00 c0       	rjmp	.+0      	; 0x4ba <__LOCK_REGION_LENGTH__+0xba>
+ 4ba:	00 00       	nop
+ 4bc:	f2 de       	rcall	.-540    	; 0x2a2 <Rear_on>
+ 4be:	00 e0       	ldi	r16, 0x00	; 0
+ 4c0:	10 e0       	ldi	r17, 0x00	; 0
+			
+			_delay_ms(500); //venter 0,5 sek med at slukke bremselys
+			
+			Rear_on(); //tænder normalt baglys
+ 4c2:	20 e0       	ldi	r18, 0x00	; 0
+			
+			backward(110,5.0,0); //start baklæns acceleration
+ 4c4:	30 e0       	ldi	r19, 0x00	; 0
+ 4c6:	40 ea       	ldi	r20, 0xA0	; 160
+ 4c8:	50 e4       	ldi	r21, 0x40	; 64
+ 4ca:	60 e0       	ldi	r22, 0x00	; 0
+ 4cc:	70 e0       	ldi	r23, 0x00	; 0
+ 4ce:	8c ed       	ldi	r24, 0xDC	; 220
+ 4d0:	92 e4       	ldi	r25, 0x42	; 66
+ 4d2:	9a d1       	rcall	.+820    	; 0x808 <backward>
+ 4d4:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			while (sensor == 6) {
+ 4d8:	86 30       	cpi	r24, 0x06	; 6
+ 4da:	e1 f3       	breq	.-8      	; 0x4d4 <__LOCK_REGION_LENGTH__+0xd4>
+ 4dc:	4c cf       	rjmp	.-360    	; 0x376 <main+0x36>
+ 4de:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 7) { //ved sensor 7 (6): bakkesekvens ---------------------------------------------------------------
+ 4e2:	87 30       	cpi	r24, 0x07	; 7
+ 4e4:	89 f4       	brne	.+34     	; 0x508 <__LOCK_REGION_LENGTH__+0x108>
+ 4e6:	ae de       	rcall	.-676    	; 0x244 <playSoundReverse>
+		
+			playSoundReverse();//afspiller reverse sound
+ 4e8:	00 e0       	ldi	r16, 0x00	; 0
+ 4ea:	10 e0       	ldi	r17, 0x00	; 0
+		
+			backward(110,5.0,0); //baglæns acceleation
+ 4ec:	20 e0       	ldi	r18, 0x00	; 0
+ 4ee:	30 e0       	ldi	r19, 0x00	; 0
+ 4f0:	40 ea       	ldi	r20, 0xA0	; 160
+ 4f2:	50 e4       	ldi	r21, 0x40	; 64
+ 4f4:	60 e0       	ldi	r22, 0x00	; 0
+ 4f6:	70 e0       	ldi	r23, 0x00	; 0
+ 4f8:	8c ed       	ldi	r24, 0xDC	; 220
+ 4fa:	92 e4       	ldi	r25, 0x42	; 66
+ 4fc:	85 d1       	rcall	.+778    	; 0x808 <backward>
+ 4fe:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			while (sensor == 7) {
+ 502:	87 30       	cpi	r24, 0x07	; 7
+ 504:	e1 f3       	breq	.-8      	; 0x4fe <__LOCK_REGION_LENGTH__+0xfe>
+ 506:	37 cf       	rjmp	.-402    	; 0x376 <main+0x36>
+ 508:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 8) { //ved sensor 8 (5): bilen bremser og kører forlæns inden refleks 4 rammes------------------------
+ 50c:	88 30       	cpi	r24, 0x08	; 8
+ 50e:	31 f5       	brne	.+76     	; 0x55c <__LOCK_REGION_LENGTH__+0x15c>
+ 510:	9f de       	rcall	.-706    	; 0x250 <playSoundBoost>
+			
+			playSoundBoost(); //afspiller boost sound
+ 512:	d6 de       	rcall	.-596    	; 0x2c0 <Braking>
+ 514:	01 e0       	ldi	r16, 0x01	; 1
+			
+			Braking(); //tænder bremselys
+ 516:	10 e0       	ldi	r17, 0x00	; 0
+ 518:	20 e0       	ldi	r18, 0x00	; 0
+			
+			backward(0,55.0,1); //baglæns deacceleation
+ 51a:	30 e0       	ldi	r19, 0x00	; 0
+ 51c:	4c e5       	ldi	r20, 0x5C	; 92
+ 51e:	52 e4       	ldi	r21, 0x42	; 66
+ 520:	60 e0       	ldi	r22, 0x00	; 0
+ 522:	70 e0       	ldi	r23, 0x00	; 0
+ 524:	cb 01       	movw	r24, r22
+ 526:	70 d1       	rcall	.+736    	; 0x808 <backward>
+ 528:	2f ef       	ldi	r18, 0xFF	; 255
+ 52a:	89 e6       	ldi	r24, 0x69	; 105
+ 52c:	98 e1       	ldi	r25, 0x18	; 24
+ 52e:	21 50       	subi	r18, 0x01	; 1
+ 530:	80 40       	sbci	r24, 0x00	; 0
+ 532:	90 40       	sbci	r25, 0x00	; 0
+ 534:	e1 f7       	brne	.-8      	; 0x52e <__LOCK_REGION_LENGTH__+0x12e>
+ 536:	00 c0       	rjmp	.+0      	; 0x538 <__LOCK_REGION_LENGTH__+0x138>
+ 538:	00 00       	nop
+ 53a:	b3 de       	rcall	.-666    	; 0x2a2 <Rear_on>
+ 53c:	00 e0       	ldi	r16, 0x00	; 0
+			
+			_delay_ms(500); //venter 0,5 sek med at slukke bremselys
+			
+			Rear_on(); //tænder baglys
+ 53e:	10 e0       	ldi	r17, 0x00	; 0
+ 540:	20 e0       	ldi	r18, 0x00	; 0
+			
+			forward(195,35.0,0); //forlæns acceleration
+ 542:	30 e0       	ldi	r19, 0x00	; 0
+ 544:	4c e0       	ldi	r20, 0x0C	; 12
+ 546:	52 e4       	ldi	r21, 0x42	; 66
+ 548:	60 e0       	ldi	r22, 0x00	; 0
+ 54a:	70 e0       	ldi	r23, 0x00	; 0
+ 54c:	83 e4       	ldi	r24, 0x43	; 67
+ 54e:	93 e4       	ldi	r25, 0x43	; 67
+ 550:	8d d0       	rcall	.+282    	; 0x66c <forward>
+ 552:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 556:	88 30       	cpi	r24, 0x08	; 8
+			
+			while (sensor == 8) {
+ 558:	e1 f3       	breq	.-8      	; 0x552 <__LOCK_REGION_LENGTH__+0x152>
+ 55a:	0d cf       	rjmp	.-486    	; 0x376 <main+0x36>
+ 55c:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 9) { //ved sensor 9 (5): ---------------------------------------------------------------
+ 560:	89 30       	cpi	r24, 0x09	; 9
+ 562:	89 f4       	brne	.+34     	; 0x586 <__LOCK_REGION_LENGTH__+0x186>
+ 564:	75 de       	rcall	.-790    	; 0x250 <playSoundBoost>
+ 566:	00 e0       	ldi	r16, 0x00	; 0
+		
+			playSoundBoost(); //afspiller boost sound
+ 568:	10 e0       	ldi	r17, 0x00	; 0
+ 56a:	20 e0       	ldi	r18, 0x00	; 0
+			
+			forward(195,25.0,0); // forlæns acceleration
+ 56c:	30 e0       	ldi	r19, 0x00	; 0
+ 56e:	48 ec       	ldi	r20, 0xC8	; 200
+ 570:	51 e4       	ldi	r21, 0x41	; 65
+ 572:	60 e0       	ldi	r22, 0x00	; 0
+ 574:	70 e0       	ldi	r23, 0x00	; 0
+ 576:	83 e4       	ldi	r24, 0x43	; 67
+ 578:	93 e4       	ldi	r25, 0x43	; 67
+ 57a:	78 d0       	rcall	.+240    	; 0x66c <forward>
+ 57c:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			while (sensor == 9) {
+ 580:	89 30       	cpi	r24, 0x09	; 9
+ 582:	e1 f3       	breq	.-8      	; 0x57c <__LOCK_REGION_LENGTH__+0x17c>
+ 584:	f8 ce       	rjmp	.-528    	; 0x376 <main+0x36>
+ 586:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+				//bliver her indtil ny sensor registreres
+			}
+			
+		} else if (sensor == 10) { //ved sensor 10 (6): ---------------------------------------------------------------
+ 58a:	8a 30       	cpi	r24, 0x0A	; 10
+ 58c:	89 f4       	brne	.+34     	; 0x5b0 <__LOCK_REGION_LENGTH__+0x1b0>
+ 58e:	60 de       	rcall	.-832    	; 0x250 <playSoundBoost>
+			
+			playSoundBoost(); //afspiller boost sound
+ 590:	00 e0       	ldi	r16, 0x00	; 0
+			
+			forward(195,10.0,0); // forlæns acceleration
+ 592:	10 e0       	ldi	r17, 0x00	; 0
+ 594:	20 e0       	ldi	r18, 0x00	; 0
+ 596:	30 e0       	ldi	r19, 0x00	; 0
+ 598:	40 e2       	ldi	r20, 0x20	; 32
+ 59a:	51 e4       	ldi	r21, 0x41	; 65
+ 59c:	60 e0       	ldi	r22, 0x00	; 0
+ 59e:	70 e0       	ldi	r23, 0x00	; 0
+ 5a0:	83 e4       	ldi	r24, 0x43	; 67
+ 5a2:	93 e4       	ldi	r25, 0x43	; 67
+ 5a4:	63 d0       	rcall	.+198    	; 0x66c <forward>
+ 5a6:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+
+			while (sensor == 10) {
+ 5aa:	8a 30       	cpi	r24, 0x0A	; 10
+ 5ac:	e1 f3       	breq	.-8      	; 0x5a6 <__LOCK_REGION_LENGTH__+0x1a6>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else if (sensor == 11) { //ved sensor 11 (7): bremser bilen og standser  ---------------------------------------------------------------
+ 5ae:	e3 ce       	rjmp	.-570    	; 0x376 <main+0x36>
+ 5b0:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+ 5b4:	8b 30       	cpi	r24, 0x0B	; 11
+			
+			playSoundGoal(); //afspiller sound goal
+ 5b6:	e1 f4       	brne	.+56     	; 0x5f0 <__LOCK_REGION_LENGTH__+0x1f0>
+ 5b8:	51 de       	rcall	.-862    	; 0x25c <playSoundGoal>
+			
+			Braking(); //tænder bremselys
+ 5ba:	82 de       	rcall	.-764    	; 0x2c0 <Braking>
+ 5bc:	01 e0       	ldi	r16, 0x01	; 1
+			
+			forward(0,25.0,1); //standser bilen inden for målområdet
+ 5be:	10 e0       	ldi	r17, 0x00	; 0
+ 5c0:	20 e0       	ldi	r18, 0x00	; 0
+ 5c2:	30 e0       	ldi	r19, 0x00	; 0
+ 5c4:	48 ec       	ldi	r20, 0xC8	; 200
+ 5c6:	51 e4       	ldi	r21, 0x41	; 65
+ 5c8:	60 e0       	ldi	r22, 0x00	; 0
+ 5ca:	70 e0       	ldi	r23, 0x00	; 0
+ 5cc:	cb 01       	movw	r24, r22
+ 5ce:	4e d0       	rcall	.+156    	; 0x66c <forward>
+ 5d0:	62 de       	rcall	.-828    	; 0x296 <head_off>
+ 5d2:	2f ef       	ldi	r18, 0xFF	; 255
+			
+			head_off(); //slukker forlys
+ 5d4:	89 e6       	ldi	r24, 0x69	; 105
+ 5d6:	98 e1       	ldi	r25, 0x18	; 24
+ 5d8:	21 50       	subi	r18, 0x01	; 1
+ 5da:	80 40       	sbci	r24, 0x00	; 0
+ 5dc:	90 40       	sbci	r25, 0x00	; 0
+ 5de:	e1 f7       	brne	.-8      	; 0x5d8 <__LOCK_REGION_LENGTH__+0x1d8>
+ 5e0:	00 c0       	rjmp	.+0      	; 0x5e2 <__LOCK_REGION_LENGTH__+0x1e2>
+ 5e2:	00 00       	nop
+ 5e4:	67 de       	rcall	.-818    	; 0x2b4 <Rear_off>
+ 5e6:	80 91 04 02 	lds	r24, 0x0204	; 0x800204 <__data_end>
+			
+			_delay_ms(500); //venter 0,5 sek med at slukke baglyset
+			
+			Rear_off(); //slukker baglys
+ 5ea:	8b 30       	cpi	r24, 0x0B	; 11
+ 5ec:	e1 f3       	breq	.-8      	; 0x5e6 <__LOCK_REGION_LENGTH__+0x1e6>
+			
+			while (sensor == 11) {
+ 5ee:	c3 ce       	rjmp	.-634    	; 0x376 <main+0x36>
+ 5f0:	10 92 99 00 	sts	0x0099, r1	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 5f4:	10 92 98 00 	sts	0x0098, r1	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+				//bliver her indtil ny sensor registreres
+			}
+		
+		} else { //hvis sensorfejl --> (sensor > 11) så stopper bilen
+			
+			OCR3A = 0; //slukker for strømmen til motoren
+ 5f8:	80 e0       	ldi	r24, 0x00	; 0
+ 5fa:	a7 dd       	rcall	.-1202   	; 0x14a <toggleLED>
+ 5fc:	81 e0       	ldi	r24, 0x01	; 1
+ 5fe:	a5 dd       	rcall	.-1206   	; 0x14a <toggleLED>
+			
+			while(1) {
+				toggleLED(0);
+ 600:	82 e0       	ldi	r24, 0x02	; 2
+ 602:	a3 dd       	rcall	.-1210   	; 0x14a <toggleLED>
+ 604:	f9 cf       	rjmp	.-14     	; 0x5f8 <__LOCK_REGION_LENGTH__+0x1f8>
+
+00000606 <D_output>:
+volatile float globalSpeed = 90.0;
+
+
+void D_output(bool state)
+{
+	if (state == true)
+ 606:	88 23       	and	r24, r24
+ 608:	31 f0       	breq	.+12     	; 0x616 <D_output+0x10>
+	PORTH |= (1 << PH3);     // 5V
+ 60a:	e2 e0       	ldi	r30, 0x02	; 2
+ 60c:	f1 e0       	ldi	r31, 0x01	; 1
+ 60e:	80 81       	ld	r24, Z
+ 610:	88 60       	ori	r24, 0x08	; 8
+ 612:	80 83       	st	Z, r24
+ 614:	08 95       	ret
+	else
+	PORTH &= ~(1 << PH3);    // 0V
+ 616:	e2 e0       	ldi	r30, 0x02	; 2
+ 618:	f1 e0       	ldi	r31, 0x01	; 1
+ 61a:	80 81       	ld	r24, Z
+ 61c:	87 7f       	andi	r24, 0xF7	; 247
+ 61e:	80 83       	st	Z, r24
+ 620:	08 95       	ret
+
+00000622 <PWM_init>:
+// ===============================
+void PWM_init()
+{
+	
+    // OC3A = PE3 (PIN 5)
+    DDRE |= (1 << PE3);
+ 622:	8d b1       	in	r24, 0x0d	; 13
+ 624:	88 60       	ori	r24, 0x08	; 8
+ 626:	8d b9       	out	0x0d, r24	; 13
+
+    // Relæ = PH3 (PIN 6)
+    DDRH |= (1 << PH3);
+ 628:	e1 e0       	ldi	r30, 0x01	; 1
+ 62a:	f1 e0       	ldi	r31, 0x01	; 1
+ 62c:	80 81       	ld	r24, Z
+ 62e:	88 60       	ori	r24, 0x08	; 8
+ 630:	80 83       	st	Z, r24
+
+    // Stop Timer 3 mens vi konfigurerer
+    TCCR3A = 0;
+ 632:	a0 e9       	ldi	r26, 0x90	; 144
+ 634:	b0 e0       	ldi	r27, 0x00	; 0
+ 636:	1c 92       	st	X, r1
+    TCCR3B = 0;
+ 638:	e1 e9       	ldi	r30, 0x91	; 145
+ 63a:	f0 e0       	ldi	r31, 0x00	; 0
+ 63c:	10 82       	st	Z, r1
+
+    // Fast PWM, TOP = ICR3 (Mode 14)
+    TCCR3A |= (1 << WGM31);
+ 63e:	8c 91       	ld	r24, X
+ 640:	82 60       	ori	r24, 0x02	; 2
+ 642:	8c 93       	st	X, r24
+    TCCR3B |= (1 << WGM32) | (1 << WGM33);
+ 644:	80 81       	ld	r24, Z
+ 646:	88 61       	ori	r24, 0x18	; 24
+ 648:	80 83       	st	Z, r24
+
+    // Non-inverted output på OC3A
+    TCCR3A |= (1 << COM3A1);
+ 64a:	8c 91       	ld	r24, X
+ 64c:	80 68       	ori	r24, 0x80	; 128
+ 64e:	8c 93       	st	X, r24
+
+    // Prescaler = 8
+    TCCR3B |= (1 << CS31);
+ 650:	80 81       	ld	r24, Z
+ 652:	82 60       	ori	r24, 0x02	; 2
+ 654:	80 83       	st	Z, r24
+
+    ICR3 = 199;      // TOP = 199 ? ca. 20 kHz
+ 656:	87 ec       	ldi	r24, 0xC7	; 199
+ 658:	90 e0       	ldi	r25, 0x00	; 0
+ 65a:	90 93 97 00 	sts	0x0097, r25	; 0x800097 <__TEXT_REGION_LENGTH__+0x7c0097>
+ 65e:	80 93 96 00 	sts	0x0096, r24	; 0x800096 <__TEXT_REGION_LENGTH__+0x7c0096>
+    OCR3A = 0;       // initial duty
+ 662:	10 92 99 00 	sts	0x0099, r1	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 666:	10 92 98 00 	sts	0x0098, r1	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+ 66a:	08 95       	ret
+
+0000066c <forward>:
+//speed = hvor meget fart vi vil accelerere eller deccelerere til 
+//factor = hvor hurtigt vi accelererer
+//direction = standsning/bremsning mens man stadig kører i samme retning. 
+//direction = 1 enabler altså sænkning af farten der går fra den gemte globale variabel globalSpeed til speed som er valgt som parameter.
+void forward(float speed, float factor, int direction)
+{
+ 66c:	8f 92       	push	r8
+ 66e:	9f 92       	push	r9
+ 670:	af 92       	push	r10
+ 672:	bf 92       	push	r11
+ 674:	cf 92       	push	r12
+ 676:	df 92       	push	r13
+ 678:	ef 92       	push	r14
+ 67a:	ff 92       	push	r15
+ 67c:	0f 93       	push	r16
+ 67e:	1f 93       	push	r17
+ 680:	6b 01       	movw	r12, r22
+ 682:	7c 01       	movw	r14, r24
+ 684:	49 01       	movw	r8, r18
+ 686:	5a 01       	movw	r10, r20
+	//D_output = styring af relæ. 0 = frem
+	D_output(false);
+ 688:	80 e0       	ldi	r24, 0x00	; 0
+ 68a:	bd df       	rcall	.-134    	; 0x606 <D_output>
+	
+	if (direction == 0)
+ 68c:	01 15       	cp	r16, r1
+ 68e:	11 05       	cpc	r17, r1
+ 690:	09 f0       	breq	.+2      	; 0x694 <forward+0x28>
+ 692:	56 c0       	rjmp	.+172    	; 0x740 <forward+0xd4>
+	{
+        for (globalSpeed; globalSpeed < speed; globalSpeed++)
+ 694:	80 91 00 02 	lds	r24, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 698:	90 91 01 02 	lds	r25, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 69c:	a0 91 02 02 	lds	r26, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 6a0:	b0 91 03 02 	lds	r27, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 6a4:	3e c0       	rjmp	.+124    	; 0x722 <forward+0xb6>
+		{
+			OCR3A = globalSpeed;
+ 6a6:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 6aa:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 6ae:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 6b2:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 6b6:	0e d2       	rcall	.+1052   	; 0xad4 <__fixunssfsi>
+ 6b8:	70 93 99 00 	sts	0x0099, r23	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 6bc:	60 93 98 00 	sts	0x0098, r22	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+			globalSpeed = globalSpeed + factor;
+ 6c0:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 6c4:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 6c8:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 6cc:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 6d0:	a5 01       	movw	r20, r10
+ 6d2:	94 01       	movw	r18, r8
+ 6d4:	97 d1       	rcall	.+814    	; 0xa04 <__addsf3>
+ 6d6:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 6da:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 6de:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 6e2:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 6e6:	2f ef       	ldi	r18, 0xFF	; 255
+ 6e8:	86 e7       	ldi	r24, 0x76	; 118
+ 6ea:	91 e0       	ldi	r25, 0x01	; 1
+ 6ec:	21 50       	subi	r18, 0x01	; 1
+ 6ee:	80 40       	sbci	r24, 0x00	; 0
+ 6f0:	90 40       	sbci	r25, 0x00	; 0
+ 6f2:	e1 f7       	brne	.-8      	; 0x6ec <forward+0x80>
+ 6f4:	00 c0       	rjmp	.+0      	; 0x6f6 <forward+0x8a>
+ 6f6:	00 00       	nop
+	//D_output = styring af relæ. 0 = frem
+	D_output(false);
+	
+	if (direction == 0)
+	{
+        for (globalSpeed; globalSpeed < speed; globalSpeed++)
+ 6f8:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 6fc:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 700:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 704:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 708:	20 e0       	ldi	r18, 0x00	; 0
+ 70a:	30 e0       	ldi	r19, 0x00	; 0
+ 70c:	40 e8       	ldi	r20, 0x80	; 128
+ 70e:	5f e3       	ldi	r21, 0x3F	; 63
+ 710:	79 d1       	rcall	.+754    	; 0xa04 <__addsf3>
+ 712:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 716:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 71a:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 71e:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 722:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 726:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 72a:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 72e:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 732:	a7 01       	movw	r20, r14
+ 734:	96 01       	movw	r18, r12
+ 736:	ca d1       	rcall	.+916    	; 0xacc <__cmpsf2>
+ 738:	88 23       	and	r24, r24
+ 73a:	0c f4       	brge	.+2      	; 0x73e <forward+0xd2>
+ 73c:	b4 cf       	rjmp	.-152    	; 0x6a6 <forward+0x3a>
+ 73e:	59 c0       	rjmp	.+178    	; 0x7f2 <forward+0x186>
+			OCR3A = globalSpeed;
+			globalSpeed = globalSpeed + factor;
+			_delay_ms(30);
+		}
+		
+	}else if (direction == 1)
+ 740:	01 30       	cpi	r16, 0x01	; 1
+ 742:	11 05       	cpc	r17, r1
+ 744:	09 f0       	breq	.+2      	; 0x748 <forward+0xdc>
+ 746:	55 c0       	rjmp	.+170    	; 0x7f2 <forward+0x186>
+	{
+      for (globalSpeed; globalSpeed > speed; globalSpeed--)
+ 748:	80 91 00 02 	lds	r24, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 74c:	90 91 01 02 	lds	r25, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 750:	a0 91 02 02 	lds	r26, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 754:	b0 91 03 02 	lds	r27, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 758:	3e c0       	rjmp	.+124    	; 0x7d6 <forward+0x16a>
+	  {
+	     OCR3A = globalSpeed;
+ 75a:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 75e:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 762:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 766:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 76a:	b4 d1       	rcall	.+872    	; 0xad4 <__fixunssfsi>
+ 76c:	70 93 99 00 	sts	0x0099, r23	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 770:	60 93 98 00 	sts	0x0098, r22	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+		 globalSpeed = globalSpeed-factor;
+ 774:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 778:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 77c:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 780:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 784:	a5 01       	movw	r20, r10
+ 786:	94 01       	movw	r18, r8
+ 788:	3c d1       	rcall	.+632    	; 0xa02 <__subsf3>
+ 78a:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 78e:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 792:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 796:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 79a:	2f ef       	ldi	r18, 0xFF	; 255
+ 79c:	86 e7       	ldi	r24, 0x76	; 118
+ 79e:	91 e0       	ldi	r25, 0x01	; 1
+ 7a0:	21 50       	subi	r18, 0x01	; 1
+ 7a2:	80 40       	sbci	r24, 0x00	; 0
+ 7a4:	90 40       	sbci	r25, 0x00	; 0
+ 7a6:	e1 f7       	brne	.-8      	; 0x7a0 <forward+0x134>
+ 7a8:	00 c0       	rjmp	.+0      	; 0x7aa <forward+0x13e>
+ 7aa:	00 00       	nop
+			_delay_ms(30);
+		}
+		
+	}else if (direction == 1)
+	{
+      for (globalSpeed; globalSpeed > speed; globalSpeed--)
+ 7ac:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 7b0:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 7b4:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 7b8:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 7bc:	20 e0       	ldi	r18, 0x00	; 0
+ 7be:	30 e0       	ldi	r19, 0x00	; 0
+ 7c0:	40 e8       	ldi	r20, 0x80	; 128
+ 7c2:	5f e3       	ldi	r21, 0x3F	; 63
+ 7c4:	1e d1       	rcall	.+572    	; 0xa02 <__subsf3>
+ 7c6:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 7ca:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 7ce:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 7d2:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 7d6:	20 91 00 02 	lds	r18, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 7da:	30 91 01 02 	lds	r19, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 7de:	40 91 02 02 	lds	r20, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 7e2:	50 91 03 02 	lds	r21, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 7e6:	c7 01       	movw	r24, r14
+ 7e8:	b6 01       	movw	r22, r12
+ 7ea:	70 d1       	rcall	.+736    	; 0xacc <__cmpsf2>
+ 7ec:	88 23       	and	r24, r24
+ 7ee:	0c f4       	brge	.+2      	; 0x7f2 <forward+0x186>
+ 7f0:	b4 cf       	rjmp	.-152    	; 0x75a <forward+0xee>
+		 globalSpeed = globalSpeed-factor;
+		 _delay_ms(30);
+	  }
+	}
+	
+}
+ 7f2:	1f 91       	pop	r17
+ 7f4:	0f 91       	pop	r16
+ 7f6:	ff 90       	pop	r15
+ 7f8:	ef 90       	pop	r14
+ 7fa:	df 90       	pop	r13
+ 7fc:	cf 90       	pop	r12
+ 7fe:	bf 90       	pop	r11
+ 800:	af 90       	pop	r10
+ 802:	9f 90       	pop	r9
+ 804:	8f 90       	pop	r8
+ 806:	08 95       	ret
+
+00000808 <backward>:
+
+void backward(float speed, float factor, int direction)
+{
+ 808:	8f 92       	push	r8
+ 80a:	9f 92       	push	r9
+ 80c:	af 92       	push	r10
+ 80e:	bf 92       	push	r11
+ 810:	cf 92       	push	r12
+ 812:	df 92       	push	r13
+ 814:	ef 92       	push	r14
+ 816:	ff 92       	push	r15
+ 818:	0f 93       	push	r16
+ 81a:	1f 93       	push	r17
+ 81c:	6b 01       	movw	r12, r22
+ 81e:	7c 01       	movw	r14, r24
+ 820:	49 01       	movw	r8, r18
+ 822:	5a 01       	movw	r10, r20
+	
+	D_output(true); //D_output = styring af relæ. 1=tilbage
+ 824:	81 e0       	ldi	r24, 0x01	; 1
+ 826:	ef de       	rcall	.-546    	; 0x606 <D_output>
+	
+	if (direction == 0)
+ 828:	01 15       	cp	r16, r1
+ 82a:	11 05       	cpc	r17, r1
+ 82c:	09 f0       	breq	.+2      	; 0x830 <backward+0x28>
+ 82e:	56 c0       	rjmp	.+172    	; 0x8dc <backward+0xd4>
+	{
+        for (globalSpeed; globalSpeed < speed; globalSpeed++) {
+ 830:	80 91 00 02 	lds	r24, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 834:	90 91 01 02 	lds	r25, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 838:	a0 91 02 02 	lds	r26, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 83c:	b0 91 03 02 	lds	r27, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 840:	3e c0       	rjmp	.+124    	; 0x8be <backward+0xb6>
+			OCR3A = globalSpeed;
+ 842:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 846:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 84a:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 84e:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 852:	40 d1       	rcall	.+640    	; 0xad4 <__fixunssfsi>
+ 854:	70 93 99 00 	sts	0x0099, r23	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 858:	60 93 98 00 	sts	0x0098, r22	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+			globalSpeed = globalSpeed + factor;
+ 85c:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 860:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 864:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 868:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 86c:	a5 01       	movw	r20, r10
+ 86e:	94 01       	movw	r18, r8
+ 870:	c9 d0       	rcall	.+402    	; 0xa04 <__addsf3>
+ 872:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 876:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 87a:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 87e:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 882:	2f ef       	ldi	r18, 0xFF	; 255
+ 884:	86 e7       	ldi	r24, 0x76	; 118
+ 886:	91 e0       	ldi	r25, 0x01	; 1
+ 888:	21 50       	subi	r18, 0x01	; 1
+ 88a:	80 40       	sbci	r24, 0x00	; 0
+ 88c:	90 40       	sbci	r25, 0x00	; 0
+ 88e:	e1 f7       	brne	.-8      	; 0x888 <backward+0x80>
+ 890:	00 c0       	rjmp	.+0      	; 0x892 <backward+0x8a>
+ 892:	00 00       	nop
+	
+	D_output(true); //D_output = styring af relæ. 1=tilbage
+	
+	if (direction == 0)
+	{
+        for (globalSpeed; globalSpeed < speed; globalSpeed++) {
+ 894:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 898:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 89c:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 8a0:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 8a4:	20 e0       	ldi	r18, 0x00	; 0
+ 8a6:	30 e0       	ldi	r19, 0x00	; 0
+ 8a8:	40 e8       	ldi	r20, 0x80	; 128
+ 8aa:	5f e3       	ldi	r21, 0x3F	; 63
+ 8ac:	ab d0       	rcall	.+342    	; 0xa04 <__addsf3>
+ 8ae:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 8b2:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 8b6:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 8ba:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 8be:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 8c2:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 8c6:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 8ca:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 8ce:	a7 01       	movw	r20, r14
+ 8d0:	96 01       	movw	r18, r12
+ 8d2:	fc d0       	rcall	.+504    	; 0xacc <__cmpsf2>
+ 8d4:	88 23       	and	r24, r24
+ 8d6:	0c f4       	brge	.+2      	; 0x8da <backward+0xd2>
+ 8d8:	b4 cf       	rjmp	.-152    	; 0x842 <backward+0x3a>
+ 8da:	59 c0       	rjmp	.+178    	; 0x98e <backward+0x186>
+			OCR3A = globalSpeed;
+			globalSpeed = globalSpeed + factor;
+			_delay_ms(30);
+		}
+	}
+	else if (direction == 1)
+ 8dc:	01 30       	cpi	r16, 0x01	; 1
+ 8de:	11 05       	cpc	r17, r1
+ 8e0:	09 f0       	breq	.+2      	; 0x8e4 <backward+0xdc>
+ 8e2:	55 c0       	rjmp	.+170    	; 0x98e <backward+0x186>
+	{
+      for (globalSpeed; globalSpeed > speed; globalSpeed--)
+ 8e4:	80 91 00 02 	lds	r24, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 8e8:	90 91 01 02 	lds	r25, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 8ec:	a0 91 02 02 	lds	r26, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 8f0:	b0 91 03 02 	lds	r27, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 8f4:	3e c0       	rjmp	.+124    	; 0x972 <backward+0x16a>
+	  {
+	     OCR3A = globalSpeed;
+ 8f6:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 8fa:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 8fe:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 902:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 906:	e6 d0       	rcall	.+460    	; 0xad4 <__fixunssfsi>
+ 908:	70 93 99 00 	sts	0x0099, r23	; 0x800099 <__TEXT_REGION_LENGTH__+0x7c0099>
+ 90c:	60 93 98 00 	sts	0x0098, r22	; 0x800098 <__TEXT_REGION_LENGTH__+0x7c0098>
+		 globalSpeed = globalSpeed - factor;
+ 910:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 914:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 918:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 91c:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 920:	a5 01       	movw	r20, r10
+ 922:	94 01       	movw	r18, r8
+ 924:	6e d0       	rcall	.+220    	; 0xa02 <__subsf3>
+ 926:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 92a:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 92e:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 932:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 936:	2f ef       	ldi	r18, 0xFF	; 255
+ 938:	86 e7       	ldi	r24, 0x76	; 118
+ 93a:	91 e0       	ldi	r25, 0x01	; 1
+ 93c:	21 50       	subi	r18, 0x01	; 1
+ 93e:	80 40       	sbci	r24, 0x00	; 0
+ 940:	90 40       	sbci	r25, 0x00	; 0
+ 942:	e1 f7       	brne	.-8      	; 0x93c <backward+0x134>
+ 944:	00 c0       	rjmp	.+0      	; 0x946 <backward+0x13e>
+ 946:	00 00       	nop
+			_delay_ms(30);
+		}
+	}
+	else if (direction == 1)
+	{
+      for (globalSpeed; globalSpeed > speed; globalSpeed--)
+ 948:	60 91 00 02 	lds	r22, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 94c:	70 91 01 02 	lds	r23, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 950:	80 91 02 02 	lds	r24, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 954:	90 91 03 02 	lds	r25, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 958:	20 e0       	ldi	r18, 0x00	; 0
+ 95a:	30 e0       	ldi	r19, 0x00	; 0
+ 95c:	40 e8       	ldi	r20, 0x80	; 128
+ 95e:	5f e3       	ldi	r21, 0x3F	; 63
+ 960:	50 d0       	rcall	.+160    	; 0xa02 <__subsf3>
+ 962:	60 93 00 02 	sts	0x0200, r22	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 966:	70 93 01 02 	sts	0x0201, r23	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 96a:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 96e:	90 93 03 02 	sts	0x0203, r25	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 972:	20 91 00 02 	lds	r18, 0x0200	; 0x800200 <__DATA_REGION_ORIGIN__>
+ 976:	30 91 01 02 	lds	r19, 0x0201	; 0x800201 <__DATA_REGION_ORIGIN__+0x1>
+ 97a:	40 91 02 02 	lds	r20, 0x0202	; 0x800202 <__DATA_REGION_ORIGIN__+0x2>
+ 97e:	50 91 03 02 	lds	r21, 0x0203	; 0x800203 <__DATA_REGION_ORIGIN__+0x3>
+ 982:	c7 01       	movw	r24, r14
+ 984:	b6 01       	movw	r22, r12
+ 986:	a2 d0       	rcall	.+324    	; 0xacc <__cmpsf2>
+ 988:	88 23       	and	r24, r24
+ 98a:	0c f4       	brge	.+2      	; 0x98e <backward+0x186>
+ 98c:	b4 cf       	rjmp	.-152    	; 0x8f6 <backward+0xee>
+		 globalSpeed = globalSpeed - factor;
+		 _delay_ms(30);
+	  }
+	}
+	
+}
+ 98e:	1f 91       	pop	r17
+ 990:	0f 91       	pop	r16
+ 992:	ff 90       	pop	r15
+ 994:	ef 90       	pop	r14
+ 996:	df 90       	pop	r13
+ 998:	cf 90       	pop	r12
+ 99a:	bf 90       	pop	r11
+ 99c:	af 90       	pop	r10
+ 99e:	9f 90       	pop	r9
+ 9a0:	8f 90       	pop	r8
+ 9a2:	08 95       	ret
+
+000009a4 <init_sensor_interrupts>:
+#include <avr/io.h>
+#include <avr/interrupt.h> //Bruges til at enable interrupts. så vores sensore virker.
+#include "sensor.h"
+
+void init_sensor_interrupts() {
+	DDRD &= (0<<PD2); //sætter Pin 2 som input på port D, da INT2 sidder på port D
+ 9a4:	8a b1       	in	r24, 0x0a	; 10
+ 9a6:	1a b8       	out	0x0a, r1	; 10
+	EIMSK |= (1<<2); // Sætter INT2 til at enable interrupts
+ 9a8:	8d b3       	in	r24, 0x1d	; 29
+ 9aa:	84 60       	ori	r24, 0x04	; 4
+ 9ac:	8d bb       	out	0x1d, r24	; 29
+	EICRA = EICRA | 0b00110000; //sætter INT2 til at lave interrupts ved rising edge
+ 9ae:	e9 e6       	ldi	r30, 0x69	; 105
+ 9b0:	f0 e0       	ldi	r31, 0x00	; 0
+ 9b2:	80 81       	ld	r24, Z
+ 9b4:	80 63       	ori	r24, 0x30	; 48
+ 9b6:	80 83       	st	Z, r24
+ 9b8:	08 95       	ret
+
+000009ba <disable_Interupts>:
+}
+
+void disable_Interupts() {
+	EIMSK &= (0<<2); // Sætter INT2 til at enable interrupts
+ 9ba:	8d b3       	in	r24, 0x1d	; 29
+ 9bc:	1d ba       	out	0x1d, r1	; 29
+ 9be:	08 95       	ret
+
+000009c0 <enable_Interupts>:
+}
+
+void enable_Interupts() {
+	EIMSK |= (1<<2); // Sætter INT2 til at enable interrupts
+ 9c0:	8d b3       	in	r24, 0x1d	; 29
+ 9c2:	84 60       	ori	r24, 0x04	; 4
+ 9c4:	8d bb       	out	0x1d, r24	; 29
+ 9c6:	08 95       	ret
+
+000009c8 <reset_Interrupt_Flag>:
+} 
+
+void reset_Interrupt_Flag() {
+	EIFR = 0b00000100; //resetter INT 2 interrupt flag
+ 9c8:	84 e0       	ldi	r24, 0x04	; 4
+ 9ca:	8c bb       	out	0x1c, r24	; 28
+ 9cc:	08 95       	ret
+
+000009ce <initSwitchPort>:
+
+// Læser alle switches samtidigt
+unsigned char switchStatus()
+{	
+	return ~PINA;
+}
+ 9ce:	11 b8       	out	0x01, r1	; 1
+ 9d0:	08 95       	ret
+
+000009d2 <switchOn>:
+// Returnerer TRUE, hvis switchen med nummeret
+// "switch_nr" er aktiveret - ellers returneres FALSE
+unsigned char switchOn(unsigned char switch_nr)
+{
+	unsigned char mask;
+	if (switch_nr > 7)
+ 9d2:	88 30       	cpi	r24, 0x08	; 8
+ 9d4:	70 f4       	brcc	.+28     	; 0x9f2 <switchOn+0x20>
+	return 0;
+	
+	mask = 0b00000001 << switch_nr;
+ 9d6:	21 e0       	ldi	r18, 0x01	; 1
+ 9d8:	30 e0       	ldi	r19, 0x00	; 0
+ 9da:	a9 01       	movw	r20, r18
+ 9dc:	02 c0       	rjmp	.+4      	; 0x9e2 <switchOn+0x10>
+ 9de:	44 0f       	add	r20, r20
+ 9e0:	55 1f       	adc	r21, r21
+ 9e2:	8a 95       	dec	r24
+ 9e4:	e2 f7       	brpl	.-8      	; 0x9de <switchOn+0xc>
+ 9e6:	ca 01       	movw	r24, r20
+	if ((PINA & mask)==0) 
+ 9e8:	90 b1       	in	r25, 0x00	; 0
+ 9ea:	89 23       	and	r24, r25
+ 9ec:	21 f4       	brne	.+8      	; 0x9f6 <switchOn+0x24>
+	return 1;
+ 9ee:	81 e0       	ldi	r24, 0x01	; 1
+ 9f0:	08 95       	ret
+// "switch_nr" er aktiveret - ellers returneres FALSE
+unsigned char switchOn(unsigned char switch_nr)
+{
+	unsigned char mask;
+	if (switch_nr > 7)
+	return 0;
+ 9f2:	80 e0       	ldi	r24, 0x00	; 0
+ 9f4:	08 95       	ret
+	
+	mask = 0b00000001 << switch_nr;
+	if ((PINA & mask)==0) 
+	return 1;
+	else 
+	return 0;
+ 9f6:	80 e0       	ldi	r24, 0x00	; 0
+}
+ 9f8:	08 95       	ret
+
+000009fa <start>:
+#include "user.h"
+#include "switch_drivere/switch.h"
+
+int start() { //denne funktion holder øje med, om trykknap 7 er trykket ned eller ej.
+	
+	return (switchOn(1)); //retunere true, hvis knappen er trykket
+ 9fa:	81 e0       	ldi	r24, 0x01	; 1
+ 9fc:	ea df       	rcall	.-44     	; 0x9d2 <switchOn>
+	
+ 9fe:	90 e0       	ldi	r25, 0x00	; 0
+ a00:	08 95       	ret
+
+00000a02 <__subsf3>:
+ a02:	50 58       	subi	r21, 0x80	; 128
+
+00000a04 <__addsf3>:
+ a04:	bb 27       	eor	r27, r27
+ a06:	aa 27       	eor	r26, r26
+ a08:	0e d0       	rcall	.+28     	; 0xa26 <__addsf3x>
+ a0a:	cb c0       	rjmp	.+406    	; 0xba2 <__fp_round>
+ a0c:	bc d0       	rcall	.+376    	; 0xb86 <__fp_pscA>
+ a0e:	30 f0       	brcs	.+12     	; 0xa1c <__addsf3+0x18>
+ a10:	c1 d0       	rcall	.+386    	; 0xb94 <__fp_pscB>
+ a12:	20 f0       	brcs	.+8      	; 0xa1c <__addsf3+0x18>
+ a14:	31 f4       	brne	.+12     	; 0xa22 <__addsf3+0x1e>
+ a16:	9f 3f       	cpi	r25, 0xFF	; 255
+ a18:	11 f4       	brne	.+4      	; 0xa1e <__addsf3+0x1a>
+ a1a:	1e f4       	brtc	.+6      	; 0xa22 <__addsf3+0x1e>
+ a1c:	b1 c0       	rjmp	.+354    	; 0xb80 <__fp_nan>
+ a1e:	0e f4       	brtc	.+2      	; 0xa22 <__addsf3+0x1e>
+ a20:	e0 95       	com	r30
+ a22:	e7 fb       	bst	r30, 7
+ a24:	a7 c0       	rjmp	.+334    	; 0xb74 <__fp_inf>
+
+00000a26 <__addsf3x>:
+ a26:	e9 2f       	mov	r30, r25
+ a28:	cd d0       	rcall	.+410    	; 0xbc4 <__fp_split3>
+ a2a:	80 f3       	brcs	.-32     	; 0xa0c <__addsf3+0x8>
+ a2c:	ba 17       	cp	r27, r26
+ a2e:	62 07       	cpc	r22, r18
+ a30:	73 07       	cpc	r23, r19
+ a32:	84 07       	cpc	r24, r20
+ a34:	95 07       	cpc	r25, r21
+ a36:	18 f0       	brcs	.+6      	; 0xa3e <__addsf3x+0x18>
+ a38:	71 f4       	brne	.+28     	; 0xa56 <__addsf3x+0x30>
+ a3a:	9e f5       	brtc	.+102    	; 0xaa2 <__addsf3x+0x7c>
+ a3c:	e5 c0       	rjmp	.+458    	; 0xc08 <__fp_zero>
+ a3e:	0e f4       	brtc	.+2      	; 0xa42 <__addsf3x+0x1c>
+ a40:	e0 95       	com	r30
+ a42:	0b 2e       	mov	r0, r27
+ a44:	ba 2f       	mov	r27, r26
+ a46:	a0 2d       	mov	r26, r0
+ a48:	0b 01       	movw	r0, r22
+ a4a:	b9 01       	movw	r22, r18
+ a4c:	90 01       	movw	r18, r0
+ a4e:	0c 01       	movw	r0, r24
+ a50:	ca 01       	movw	r24, r20
+ a52:	a0 01       	movw	r20, r0
+ a54:	11 24       	eor	r1, r1
+ a56:	ff 27       	eor	r31, r31
+ a58:	59 1b       	sub	r21, r25
+ a5a:	99 f0       	breq	.+38     	; 0xa82 <__addsf3x+0x5c>
+ a5c:	59 3f       	cpi	r21, 0xF9	; 249
+ a5e:	50 f4       	brcc	.+20     	; 0xa74 <__addsf3x+0x4e>
+ a60:	50 3e       	cpi	r21, 0xE0	; 224
+ a62:	68 f1       	brcs	.+90     	; 0xabe <__addsf3x+0x98>
+ a64:	1a 16       	cp	r1, r26
+ a66:	f0 40       	sbci	r31, 0x00	; 0
+ a68:	a2 2f       	mov	r26, r18
+ a6a:	23 2f       	mov	r18, r19
+ a6c:	34 2f       	mov	r19, r20
+ a6e:	44 27       	eor	r20, r20
+ a70:	58 5f       	subi	r21, 0xF8	; 248
+ a72:	f3 cf       	rjmp	.-26     	; 0xa5a <__addsf3x+0x34>
+ a74:	46 95       	lsr	r20
+ a76:	37 95       	ror	r19
+ a78:	27 95       	ror	r18
+ a7a:	a7 95       	ror	r26
+ a7c:	f0 40       	sbci	r31, 0x00	; 0
+ a7e:	53 95       	inc	r21
+ a80:	c9 f7       	brne	.-14     	; 0xa74 <__addsf3x+0x4e>
+ a82:	7e f4       	brtc	.+30     	; 0xaa2 <__addsf3x+0x7c>
+ a84:	1f 16       	cp	r1, r31
+ a86:	ba 0b       	sbc	r27, r26
+ a88:	62 0b       	sbc	r22, r18
+ a8a:	73 0b       	sbc	r23, r19
+ a8c:	84 0b       	sbc	r24, r20
+ a8e:	ba f0       	brmi	.+46     	; 0xabe <__addsf3x+0x98>
+ a90:	91 50       	subi	r25, 0x01	; 1
+ a92:	a1 f0       	breq	.+40     	; 0xabc <__addsf3x+0x96>
+ a94:	ff 0f       	add	r31, r31
+ a96:	bb 1f       	adc	r27, r27
+ a98:	66 1f       	adc	r22, r22
+ a9a:	77 1f       	adc	r23, r23
+ a9c:	88 1f       	adc	r24, r24
+ a9e:	c2 f7       	brpl	.-16     	; 0xa90 <__addsf3x+0x6a>
+ aa0:	0e c0       	rjmp	.+28     	; 0xabe <__addsf3x+0x98>
+ aa2:	ba 0f       	add	r27, r26
+ aa4:	62 1f       	adc	r22, r18
+ aa6:	73 1f       	adc	r23, r19
+ aa8:	84 1f       	adc	r24, r20
+ aaa:	48 f4       	brcc	.+18     	; 0xabe <__addsf3x+0x98>
+ aac:	87 95       	ror	r24
+ aae:	77 95       	ror	r23
+ ab0:	67 95       	ror	r22
+ ab2:	b7 95       	ror	r27
+ ab4:	f7 95       	ror	r31
+ ab6:	9e 3f       	cpi	r25, 0xFE	; 254
+ ab8:	08 f0       	brcs	.+2      	; 0xabc <__addsf3x+0x96>
+ aba:	b3 cf       	rjmp	.-154    	; 0xa22 <__addsf3+0x1e>
+ abc:	93 95       	inc	r25
+ abe:	88 0f       	add	r24, r24
+ ac0:	08 f0       	brcs	.+2      	; 0xac4 <__addsf3x+0x9e>
+ ac2:	99 27       	eor	r25, r25
+ ac4:	ee 0f       	add	r30, r30
+ ac6:	97 95       	ror	r25
+ ac8:	87 95       	ror	r24
+ aca:	08 95       	ret
+
+00000acc <__cmpsf2>:
+ acc:	2f d0       	rcall	.+94     	; 0xb2c <__fp_cmp>
+ ace:	08 f4       	brcc	.+2      	; 0xad2 <__cmpsf2+0x6>
+ ad0:	81 e0       	ldi	r24, 0x01	; 1
+ ad2:	08 95       	ret
+
+00000ad4 <__fixunssfsi>:
+ ad4:	7f d0       	rcall	.+254    	; 0xbd4 <__fp_splitA>
+ ad6:	88 f0       	brcs	.+34     	; 0xafa <__fixunssfsi+0x26>
+ ad8:	9f 57       	subi	r25, 0x7F	; 127
+ ada:	90 f0       	brcs	.+36     	; 0xb00 <__fixunssfsi+0x2c>
+ adc:	b9 2f       	mov	r27, r25
+ ade:	99 27       	eor	r25, r25
+ ae0:	b7 51       	subi	r27, 0x17	; 23
+ ae2:	a0 f0       	brcs	.+40     	; 0xb0c <__fixunssfsi+0x38>
+ ae4:	d1 f0       	breq	.+52     	; 0xb1a <__fixunssfsi+0x46>
+ ae6:	66 0f       	add	r22, r22
+ ae8:	77 1f       	adc	r23, r23
+ aea:	88 1f       	adc	r24, r24
+ aec:	99 1f       	adc	r25, r25
+ aee:	1a f0       	brmi	.+6      	; 0xaf6 <__fixunssfsi+0x22>
+ af0:	ba 95       	dec	r27
+ af2:	c9 f7       	brne	.-14     	; 0xae6 <__fixunssfsi+0x12>
+ af4:	12 c0       	rjmp	.+36     	; 0xb1a <__fixunssfsi+0x46>
+ af6:	b1 30       	cpi	r27, 0x01	; 1
+ af8:	81 f0       	breq	.+32     	; 0xb1a <__fixunssfsi+0x46>
+ afa:	86 d0       	rcall	.+268    	; 0xc08 <__fp_zero>
+ afc:	b1 e0       	ldi	r27, 0x01	; 1
+ afe:	08 95       	ret
+ b00:	83 c0       	rjmp	.+262    	; 0xc08 <__fp_zero>
+ b02:	67 2f       	mov	r22, r23
+ b04:	78 2f       	mov	r23, r24
+ b06:	88 27       	eor	r24, r24
+ b08:	b8 5f       	subi	r27, 0xF8	; 248
+ b0a:	39 f0       	breq	.+14     	; 0xb1a <__fixunssfsi+0x46>
+ b0c:	b9 3f       	cpi	r27, 0xF9	; 249
+ b0e:	cc f3       	brlt	.-14     	; 0xb02 <__fixunssfsi+0x2e>
+ b10:	86 95       	lsr	r24
+ b12:	77 95       	ror	r23
+ b14:	67 95       	ror	r22
+ b16:	b3 95       	inc	r27
+ b18:	d9 f7       	brne	.-10     	; 0xb10 <__fixunssfsi+0x3c>
+ b1a:	3e f4       	brtc	.+14     	; 0xb2a <__fixunssfsi+0x56>
+ b1c:	90 95       	com	r25
+ b1e:	80 95       	com	r24
+ b20:	70 95       	com	r23
+ b22:	61 95       	neg	r22
+ b24:	7f 4f       	sbci	r23, 0xFF	; 255
+ b26:	8f 4f       	sbci	r24, 0xFF	; 255
+ b28:	9f 4f       	sbci	r25, 0xFF	; 255
+ b2a:	08 95       	ret
+
+00000b2c <__fp_cmp>:
+ b2c:	99 0f       	add	r25, r25
+ b2e:	00 08       	sbc	r0, r0
+ b30:	55 0f       	add	r21, r21
+ b32:	aa 0b       	sbc	r26, r26
+ b34:	e0 e8       	ldi	r30, 0x80	; 128
+ b36:	fe ef       	ldi	r31, 0xFE	; 254
+ b38:	16 16       	cp	r1, r22
+ b3a:	17 06       	cpc	r1, r23
+ b3c:	e8 07       	cpc	r30, r24
+ b3e:	f9 07       	cpc	r31, r25
+ b40:	c0 f0       	brcs	.+48     	; 0xb72 <__fp_cmp+0x46>
+ b42:	12 16       	cp	r1, r18
+ b44:	13 06       	cpc	r1, r19
+ b46:	e4 07       	cpc	r30, r20
+ b48:	f5 07       	cpc	r31, r21
+ b4a:	98 f0       	brcs	.+38     	; 0xb72 <__fp_cmp+0x46>
+ b4c:	62 1b       	sub	r22, r18
+ b4e:	73 0b       	sbc	r23, r19
+ b50:	84 0b       	sbc	r24, r20
+ b52:	95 0b       	sbc	r25, r21
+ b54:	39 f4       	brne	.+14     	; 0xb64 <__fp_cmp+0x38>
+ b56:	0a 26       	eor	r0, r26
+ b58:	61 f0       	breq	.+24     	; 0xb72 <__fp_cmp+0x46>
+ b5a:	23 2b       	or	r18, r19
+ b5c:	24 2b       	or	r18, r20
+ b5e:	25 2b       	or	r18, r21
+ b60:	21 f4       	brne	.+8      	; 0xb6a <__fp_cmp+0x3e>
+ b62:	08 95       	ret
+ b64:	0a 26       	eor	r0, r26
+ b66:	09 f4       	brne	.+2      	; 0xb6a <__fp_cmp+0x3e>
+ b68:	a1 40       	sbci	r26, 0x01	; 1
+ b6a:	a6 95       	lsr	r26
+ b6c:	8f ef       	ldi	r24, 0xFF	; 255
+ b6e:	81 1d       	adc	r24, r1
+ b70:	81 1d       	adc	r24, r1
+ b72:	08 95       	ret
+
+00000b74 <__fp_inf>:
+ b74:	97 f9       	bld	r25, 7
+ b76:	9f 67       	ori	r25, 0x7F	; 127
+ b78:	80 e8       	ldi	r24, 0x80	; 128
+ b7a:	70 e0       	ldi	r23, 0x00	; 0
+ b7c:	60 e0       	ldi	r22, 0x00	; 0
+ b7e:	08 95       	ret
+
+00000b80 <__fp_nan>:
+ b80:	9f ef       	ldi	r25, 0xFF	; 255
+ b82:	80 ec       	ldi	r24, 0xC0	; 192
+ b84:	08 95       	ret
+
+00000b86 <__fp_pscA>:
+ b86:	00 24       	eor	r0, r0
+ b88:	0a 94       	dec	r0
+ b8a:	16 16       	cp	r1, r22
+ b8c:	17 06       	cpc	r1, r23
+ b8e:	18 06       	cpc	r1, r24
+ b90:	09 06       	cpc	r0, r25
+ b92:	08 95       	ret
+
+00000b94 <__fp_pscB>:
+ b94:	00 24       	eor	r0, r0
+ b96:	0a 94       	dec	r0
+ b98:	12 16       	cp	r1, r18
+ b9a:	13 06       	cpc	r1, r19
+ b9c:	14 06       	cpc	r1, r20
+ b9e:	05 06       	cpc	r0, r21
+ ba0:	08 95       	ret
+
+00000ba2 <__fp_round>:
+ ba2:	09 2e       	mov	r0, r25
+ ba4:	03 94       	inc	r0
+ ba6:	00 0c       	add	r0, r0
+ ba8:	11 f4       	brne	.+4      	; 0xbae <__fp_round+0xc>
+ baa:	88 23       	and	r24, r24
+ bac:	52 f0       	brmi	.+20     	; 0xbc2 <__fp_round+0x20>
+ bae:	bb 0f       	add	r27, r27
+ bb0:	40 f4       	brcc	.+16     	; 0xbc2 <__fp_round+0x20>
+ bb2:	bf 2b       	or	r27, r31
+ bb4:	11 f4       	brne	.+4      	; 0xbba <__fp_round+0x18>
+ bb6:	60 ff       	sbrs	r22, 0
+ bb8:	04 c0       	rjmp	.+8      	; 0xbc2 <__fp_round+0x20>
+ bba:	6f 5f       	subi	r22, 0xFF	; 255
+ bbc:	7f 4f       	sbci	r23, 0xFF	; 255
+ bbe:	8f 4f       	sbci	r24, 0xFF	; 255
+ bc0:	9f 4f       	sbci	r25, 0xFF	; 255
+ bc2:	08 95       	ret
+
+00000bc4 <__fp_split3>:
+ bc4:	57 fd       	sbrc	r21, 7
+ bc6:	90 58       	subi	r25, 0x80	; 128
+ bc8:	44 0f       	add	r20, r20
+ bca:	55 1f       	adc	r21, r21
+ bcc:	59 f0       	breq	.+22     	; 0xbe4 <__fp_splitA+0x10>
+ bce:	5f 3f       	cpi	r21, 0xFF	; 255
+ bd0:	71 f0       	breq	.+28     	; 0xbee <__fp_splitA+0x1a>
+ bd2:	47 95       	ror	r20
+
+00000bd4 <__fp_splitA>:
+ bd4:	88 0f       	add	r24, r24
+ bd6:	97 fb       	bst	r25, 7
+ bd8:	99 1f       	adc	r25, r25
+ bda:	61 f0       	breq	.+24     	; 0xbf4 <__fp_splitA+0x20>
+ bdc:	9f 3f       	cpi	r25, 0xFF	; 255
+ bde:	79 f0       	breq	.+30     	; 0xbfe <__fp_splitA+0x2a>
+ be0:	87 95       	ror	r24
+ be2:	08 95       	ret
+ be4:	12 16       	cp	r1, r18
+ be6:	13 06       	cpc	r1, r19
+ be8:	14 06       	cpc	r1, r20
+ bea:	55 1f       	adc	r21, r21
+ bec:	f2 cf       	rjmp	.-28     	; 0xbd2 <__fp_split3+0xe>
+ bee:	46 95       	lsr	r20
+ bf0:	f1 df       	rcall	.-30     	; 0xbd4 <__fp_splitA>
+ bf2:	08 c0       	rjmp	.+16     	; 0xc04 <__fp_splitA+0x30>
+ bf4:	16 16       	cp	r1, r22
+ bf6:	17 06       	cpc	r1, r23
+ bf8:	18 06       	cpc	r1, r24
+ bfa:	99 1f       	adc	r25, r25
+ bfc:	f1 cf       	rjmp	.-30     	; 0xbe0 <__fp_splitA+0xc>
+ bfe:	86 95       	lsr	r24
+ c00:	71 05       	cpc	r23, r1
+ c02:	61 05       	cpc	r22, r1
+ c04:	08 94       	sec
+ c06:	08 95       	ret
+
+00000c08 <__fp_zero>:
+ c08:	e8 94       	clt
+
+00000c0a <__fp_szero>:
+ c0a:	bb 27       	eor	r27, r27
+ c0c:	66 27       	eor	r22, r22
+ c0e:	77 27       	eor	r23, r23
+ c10:	cb 01       	movw	r24, r22
+ c12:	97 f9       	bld	r25, 7
+ c14:	08 95       	ret
+
+00000c16 <_exit>:
+ c16:	f8 94       	cli
+
+00000c18 <__stop_program>:
+ c18:	ff cf       	rjmp	.-2      	; 0xc18 <__stop_program>
